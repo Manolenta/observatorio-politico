@@ -1,6 +1,18 @@
 {
  "entradas": [
   {
+   "fecha": "2026-11-28T16:40:01+01:00",
+   "n_cambios": 1,
+   "cambios": [
+    {
+     "cifra": "BOE · XV · rdl_convalidados_publicados",
+     "antes": 53,
+     "ahora": 58
+    }
+   ],
+   "nota": ""
+  },
+  {
    "fecha": "2026-11-26T18:01:55+01:00",
    "n_cambios": 1,
    "cambios": [
@@ -253,7 +265,7 @@
   "BOE · XV · leyes_ordinarias": 21,
   "BOE · XV · leyes_organicas": 13,
   "BOE · XV · rdl": 76,
-  "BOE · XV · rdl_convalidados_publicados": 53,
+  "BOE · XV · rdl_convalidados_publicados": 58,
   "BOE · XV · rdl_derogados": 14,
   "BOE · indultos · 1977": 199,
   "BOE · indultos · 1978": 200,
@@ -400,6 +412,6 @@
   "RDL tramitados como PL · XV": 43,
   "RDL tramitados como PL · XV · ley": 0
  },
- "ultima_ejecucion": "2026-11-27T17:47:30+01:00",
- "ultima_actualizacion_datos": "2026-11-26T18:01:55+01:00"
+ "ultima_ejecucion": "2026-11-28T16:40:01+01:00",
+ "ultima_actualizacion_datos": "2026-11-28T16:40:01+01:00"
 }
