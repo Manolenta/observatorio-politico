@@ -3,6 +3,9 @@
 Generado automáticamente por `scripts/changelog.py` en cada actualización: solo se anotan las cifras que cambian.
 Los cambios de código y metodología están en el historial de git.
 
+## 2026-11-29 16:40 (hora de Madrid) · 1 cifras
+- Días en funciones · elecciones 2026-11-29: None → 0
+
 ## 2026-11-28 16:40 (hora de Madrid) · 1 cifras
 - BOE · XV · rdl_convalidados_publicados: 53 → 58
 
