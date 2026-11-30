@@ -1,5 +1,5 @@
 {
- "extraido": "2026-11-29T16:39:51+01:00",
+ "extraido": "2026-11-30T20:21:37+01:00",
  "fuente": "https://www.boe.es/buscar/boe.php",
  "nota": "Normas de la Jefatura del Estado en Sección I del BOE cuyo título empieza por 'Ley', 'Ley Orgánica' o 'Real Decreto-ley'; asignadas por fecha de la disposición. RDL derogados = 'Acuerdo de derogación' publicado por el Congreso (no convalidados).",
  "por_legislatura": [
@@ -231,7 +231,7 @@
   {
    "legislatura": "XV",
    "inicio": "2023-08-17",
-   "fin": "2026-11-29",
+   "fin": "2026-11-30",
    "gobierno": "Sánchez (PSOE-Sumar)",
    "años": 3.29,
    "leyes_ordinarias": 21,
@@ -4952,13 +4952,6 @@
    "ref": "BOE-A-1982-16315",
    "titulo": "Ley 24/1982, de 16 de junio, sobre prácticas y enseñanzas sanitarias especializadas."
   },
-  "Ley Orgánica 5/1982": {
-   "tipo": "Ley Orgánica",
-   "num": 5,
-   "fecha": "1982-07-01",
-   "ref": "BOE-A-1982-17235",
-   "titulo": "Ley Orgánica 5/1982, de 1 de julio, de Estatuto de Autonomía de la Comunidad Valenciana."
-  },
   "Ley 25/1982": {
    "tipo": "Ley",
    "num": 25,
@@ -5021,6 +5014,13 @@
    "fecha": "1982-07-01",
    "ref": "BOE-A-1982-17244",
    "titulo": "Ley 33/1982, de 1 de julio, sobre concesión de un suplemento de crédito por importe de pesetas 18.000.000.000 al presupuesto en vigor del Ministerio de Industria y Energía, para dotar al Instituto Nac"
+  },
+  "Ley Orgánica 5/1982": {
+   "tipo": "Ley Orgánica",
+   "num": 5,
+   "fecha": "1982-07-01",
+   "ref": "BOE-A-1982-17235",
+   "titulo": "Ley Orgánica 5/1982, de 1 de julio, de Estatuto de Autonomía de la Comunidad Valenciana."
   },
   "Ley Orgánica 6/1982": {
    "tipo": "Ley Orgánica",
@@ -13933,19 +13933,19 @@
    "ref": "BOE-A-2003-20976",
    "titulo": "Ley 37/2003, de 17 de noviembre, del Ruido."
   },
-  "Ley 38/2003": {
-   "tipo": "Ley",
-   "num": 38,
-   "fecha": "2003-11-17",
-   "ref": "BOE-A-2003-20977",
-   "titulo": "Ley 38/2003, de 17 de noviembre, General de Subvenciones."
-  },
   "Ley 39/2003": {
    "tipo": "Ley",
    "num": 39,
    "fecha": "2003-11-17",
    "ref": "BOE-A-2003-20978",
    "titulo": "Ley 39/2003, de 17 de noviembre, del Sector Ferroviario."
+  },
+  "Ley 38/2003": {
+   "tipo": "Ley",
+   "num": 38,
+   "fecha": "2003-11-17",
+   "ref": "BOE-A-2003-20977",
+   "titulo": "Ley 38/2003, de 17 de noviembre, General de Subvenciones."
   },
   "Ley 40/2003": {
    "tipo": "Ley",
@@ -15494,19 +15494,19 @@
    "ref": "BOE-A-2007-19322",
    "titulo": "Ley 33/2007, de 7 de noviembre, de reforma de la Ley 15/1980, de 22 de abril, de creación del Consejo de Seguridad Nuclear."
   },
-  "Ley 34/2007": {
-   "tipo": "Ley",
-   "num": 34,
-   "fecha": "2007-11-15",
-   "ref": "BOE-A-2007-19744",
-   "titulo": "Ley 34/2007, de 15 de noviembre, de calidad del aire y protección de la atmósfera."
-  },
   "Ley 35/2007": {
    "tipo": "Ley",
    "num": 35,
    "fecha": "2007-11-15",
    "ref": "BOE-A-2007-19745",
    "titulo": "Ley 35/2007, de 15 de noviembre, por la que se establece la deducción por nacimiento o adopción en el Impuesto sobre la Renta de las Personas Físicas y la prestación económica de pago único de la Segu"
+  },
+  "Ley 34/2007": {
+   "tipo": "Ley",
+   "num": 34,
+   "fecha": "2007-11-15",
+   "ref": "BOE-A-2007-19744",
+   "titulo": "Ley 34/2007, de 15 de noviembre, de calidad del aire y protección de la atmósfera."
   },
   "Ley 36/2007": {
    "tipo": "Ley",
@@ -21787,6 +21787,13 @@
    "ref": "BOE-A-2026-23605",
    "titulo": "Real Decreto-ley 36/2026, de 10 de noviembre, de medidas para el adecuado despliegue de la reforma del Sistema para la Autonomía y Atención a la Dependencia."
   },
+  "Real Decreto-ley 39/2026": {
+   "tipo": "Real Decreto-ley",
+   "num": 39,
+   "fecha": "2026-11-17",
+   "ref": "BOE-A-2026-24121",
+   "titulo": "Real Decreto-ley 39/2026, de 17 de noviembre, por el que se modifican el texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre; "
+  },
   "Real Decreto-ley 37/2026": {
    "tipo": "Real Decreto-ley",
    "num": 37,
@@ -21801,12 +21808,12 @@
    "ref": "BOE-A-2026-24120",
    "titulo": "Real Decreto-ley 38/2026, de 17 de noviembre, por el que se adoptan medidas relativas a los recursos de los sistemas de financiación territorial y medidas fiscales urgentes para evitar la tributación "
   },
-  "Real Decreto-ley 39/2026": {
+  "Real Decreto-ley 41/2026": {
    "tipo": "Real Decreto-ley",
-   "num": 39,
-   "fecha": "2026-11-17",
-   "ref": "BOE-A-2026-24121",
-   "titulo": "Real Decreto-ley 39/2026, de 17 de noviembre, por el que se modifican el texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre; "
+   "num": 41,
+   "fecha": "2026-11-20",
+   "ref": "BOE-A-2026-24438",
+   "titulo": "Real Decreto-ley 41/2026, de 20 de noviembre, por el que se modifica la Ley 1/2005, de 9 de marzo, por la que se regula el régimen del comercio de derechos de emisión de gases de efecto invernadero."
   },
   "Real Decreto-ley 40/2026": {
    "tipo": "Real Decreto-ley",
@@ -21814,13 +21821,6 @@
    "fecha": "2026-11-20",
    "ref": "BOE-A-2026-24437",
    "titulo": "Real Decreto-ley 40/2026, de 20 de noviembre, de medidas urgentes para el impulso de la competitividad y la soberanía tecnológica en el ámbito científico e investigador."
-  },
-  "Real Decreto-ley 41/2026": {
-   "tipo": "Real Decreto-ley",
-   "num": 41,
-   "fecha": "2026-11-20",
-   "ref": "BOE-A-2026-24438",
-   "titulo": "Real Decreto-ley 41/2026, de 20 de noviembre, por el que se modifica la Ley 1/2005, de 9 de marzo, por la que se regula el régimen del comercio de derechos de emisión de gases de efecto invernadero."
   },
   "Real Decreto-ley 42/2026": {
    "tipo": "Real Decreto-ley",
@@ -25122,10 +25122,6 @@
    "fecha": "2026-11-17",
    "ref_acuerdo": "BOE-A-2026-25020"
   },
-  "Real Decreto-ley 38/2026": {
-   "fecha": "2026-11-17",
-   "ref_acuerdo": "BOE-A-2026-25021"
-  },
   "Real Decreto-ley 39/2026": {
    "fecha": "2026-11-17",
    "ref_acuerdo": "BOE-A-2026-25022"
@@ -25133,6 +25129,10 @@
   "Real Decreto-ley 40/2026": {
    "fecha": "2026-11-20",
    "ref_acuerdo": "BOE-A-2026-25023"
+  },
+  "Real Decreto-ley 38/2026": {
+   "fecha": "2026-11-17",
+   "ref_acuerdo": "BOE-A-2026-25021"
   },
   "Real Decreto-ley 41/2026": {
    "fecha": "2026-11-20",
