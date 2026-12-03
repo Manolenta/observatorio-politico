@@ -1,6 +1,23 @@
 {
  "entradas": [
   {
+   "fecha": "2026-12-03T08:47:42+01:00",
+   "n_cambios": 2,
+   "cambios": [
+    {
+     "cifra": "BOE · indultos · 1990",
+     "antes": 338,
+     "ahora": 337
+    },
+    {
+     "cifra": "Días en funciones · elecciones 2026-11-29",
+     "antes": 3,
+     "ahora": 4
+    }
+   ],
+   "nota": ""
+  },
+  {
    "fecha": "2026-12-02T03:43:31+01:00",
    "n_cambios": 1,
    "cambios": [
@@ -316,7 +333,7 @@
   "BOE · indultos · 1987": 171,
   "BOE · indultos · 1988": 277,
   "BOE · indultos · 1989": 270,
-  "BOE · indultos · 1990": 338,
+  "BOE · indultos · 1990": 337,
   "BOE · indultos · 1991": 415,
   "BOE · indultos · 1992": 479,
   "BOE · indultos · 1993": 929,
@@ -439,7 +456,7 @@
   "Días en funciones · elecciones 2015-12-20": 315,
   "Días en funciones · elecciones 2019-04-28": 254,
   "Días en funciones · elecciones 2023-07-23": 116,
-  "Días en funciones · elecciones 2026-11-29": 3,
+  "Días en funciones · elecciones 2026-11-29": 4,
   "Retraso CGPJ · renovación 1990-11-06": 21,
   "Retraso CGPJ · renovación 1996-07-23": 260,
   "Retraso CGPJ · renovación 2001-11-06": 106,
@@ -449,6 +466,6 @@
   "RDL tramitados como PL · XV": 43,
   "RDL tramitados como PL · XV · ley": 0
  },
- "ultima_ejecucion": "2026-12-02T03:43:31+01:00",
- "ultima_actualizacion_datos": "2026-12-02T03:43:31+01:00"
+ "ultima_ejecucion": "2026-12-03T08:47:42+01:00",
+ "ultima_actualizacion_datos": "2026-12-03T08:47:42+01:00"
 }
