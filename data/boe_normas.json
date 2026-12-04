@@ -1,5 +1,5 @@
 {
- "extraido": "2026-12-03T08:46:40+01:00",
+ "extraido": "2026-12-04T15:57:34+01:00",
  "fuente": "https://www.boe.es/buscar/boe.php",
  "nota": "Normas de la Jefatura del Estado en Sección I del BOE cuyo título empieza por 'Ley', 'Ley Orgánica' o 'Real Decreto-ley'; asignadas por fecha de la disposición. RDL derogados = 'Acuerdo de derogación' publicado por el Congreso (no convalidados).",
  "por_legislatura": [
@@ -231,7 +231,7 @@
   {
    "legislatura": "XV",
    "inicio": "2023-08-17",
-   "fin": "2026-12-03",
+   "fin": "2026-12-04",
    "gobierno": "Sánchez (PSOE-Sumar)",
    "años": 3.3,
    "leyes_ordinarias": 21,
@@ -239,7 +239,7 @@
    "rdl": 76,
    "rdl_derogados": 14,
    "rdl_convalidados_publicados": 58,
-   "rdl_por_año": 23.1,
+   "rdl_por_año": 23.0,
    "leyes_por_año": 10.3,
    "ratio_rdl_leyes": 2.24
   }
@@ -4882,19 +4882,19 @@
    "ref": "BOE-A-1982-12016",
    "titulo": "Ley 17/1982, de 21 de mayo, de creación de nuevos Juzgados en Cataluña y en el País Vasco."
   },
-  "Ley 18/1982": {
-   "tipo": "Ley",
-   "num": 18,
-   "fecha": "1982-05-26",
-   "ref": "BOE-A-1982-13818",
-   "titulo": "Ley 18/1982, de 26 de mayo, sobre régimen fiscal de agrupaciones y uniones temporales de Empresas y de las Sociedades de desarrollo industrial regional."
-  },
   "Ley 19/1982": {
    "tipo": "Ley",
    "num": 19,
    "fecha": "1982-05-26",
    "ref": "BOE-A-1982-13819",
    "titulo": "Ley 19/1982, de 26 de mayo, sobre contratación de productos agrarios."
+  },
+  "Ley 18/1982": {
+   "tipo": "Ley",
+   "num": 18,
+   "fecha": "1982-05-26",
+   "ref": "BOE-A-1982-13818",
+   "titulo": "Ley 18/1982, de 26 de mayo, sobre régimen fiscal de agrupaciones y uniones temporales de Empresas y de las Sociedades de desarrollo industrial regional."
   },
   "Ley Orgánica 3/1982": {
    "tipo": "Ley Orgánica",
@@ -5162,19 +5162,19 @@
    "ref": "BOE-A-1982-19495",
    "titulo": "Ley 53/1982, de 13 de julio, sobre infracciones que en materia de pesca marítima cometan los buques extranjeros en las aguas bajo jurisdicción española y los buques españoles, cualesquiera que sean el"
   },
-  "Ley 50/1982": {
-   "tipo": "Ley",
-   "num": 50,
-   "fecha": "1982-07-03",
-   "ref": "BOE-A-1982-19492",
-   "titulo": "Ley 50/1982, de 3 de julio, sobre concesión de un crédito extraordinario por importe de pesetas 1.306.136.805, al Presupuesto en vigor del Ministerio de Transportes y Comunicaciones, para atender el m"
-  },
   "Ley 49/1982": {
    "tipo": "Ley",
    "num": 49,
    "fecha": "1982-07-03",
    "ref": "BOE-A-1982-19491",
    "titulo": "Ley 49/1982, de 3 de julio, sobre concesión de un crédito extraordinario por importe de 330.464.405 pesetas, para satisfacer los gastos ocasionados por la celebración de la elección del Parlamento Gal"
+  },
+  "Ley 50/1982": {
+   "tipo": "Ley",
+   "num": 50,
+   "fecha": "1982-07-03",
+   "ref": "BOE-A-1982-19492",
+   "titulo": "Ley 50/1982, de 3 de julio, sobre concesión de un crédito extraordinario por importe de pesetas 1.306.136.805, al Presupuesto en vigor del Ministerio de Transportes y Comunicaciones, para atender el m"
   },
   "Ley Orgánica 8/1982": {
    "tipo": "Ley Orgánica",
@@ -8865,13 +8865,6 @@
    "ref": "BOE-A-1992-25817",
    "titulo": "Ley Orgánica 7/1992, de 20 de noviembre, por la que se fija la edad de jubilación de Jueces y Magistrados y se integra diverso personal médico en el Cuerpo de Médicos Forenses."
   },
-  "Ley 27/1992": {
-   "tipo": "Ley",
-   "num": 27,
-   "fecha": "1992-11-24",
-   "ref": "BOE-A-1992-26146",
-   "titulo": "Ley 27/1992, de 24 de noviembre, de Puertos del Estado y de la Marina Mercante."
-  },
   "Ley 28/1992": {
    "tipo": "Ley",
    "num": 28,
@@ -8885,6 +8878,13 @@
    "fecha": "1992-11-24",
    "ref": "BOE-A-1992-26148",
    "titulo": "Ley 29/1992, de 24 de noviembre, sobre concesión de un crédito extraordinario por importe de 1.324.761.828 pesetas para el abono al personal caminero del Estado en activo de diferencias retributivas p"
+  },
+  "Ley 27/1992": {
+   "tipo": "Ley",
+   "num": 27,
+   "fecha": "1992-11-24",
+   "ref": "BOE-A-1992-26146",
+   "titulo": "Ley 27/1992, de 24 de noviembre, de Puertos del Estado y de la Marina Mercante."
   },
   "Ley 30/1992": {
    "tipo": "Ley",
@@ -8956,19 +8956,19 @@
    "ref": "BOE-A-1992-28739",
    "titulo": "Ley 36/1992, de 28 de diciembre, sobre modificación del Estatuto de los Trabajadores en materia de indemnización en los supuestos de extinción contractual por jubilación del empresario."
   },
-  "Ley 37/1992": {
-   "tipo": "Ley",
-   "num": 37,
-   "fecha": "1992-12-28",
-   "ref": "BOE-A-1992-28740",
-   "titulo": "Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido."
-  },
   "Ley 38/1992": {
    "tipo": "Ley",
    "num": 38,
    "fecha": "1992-12-28",
    "ref": "BOE-A-1992-28741",
    "titulo": "Ley 38/1992, de 28 de diciembre, de Impuestos Especiales."
+  },
+  "Ley 37/1992": {
+   "tipo": "Ley",
+   "num": 37,
+   "fecha": "1992-12-28",
+   "ref": "BOE-A-1992-28740",
+   "titulo": "Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido."
   },
   "Ley 39/1992": {
    "tipo": "Ley",
@@ -14108,19 +14108,19 @@
    "ref": "BOE-A-2003-23101",
    "titulo": "Ley 55/2003, de 16 de diciembre, del Estatuto Marco del personal estatutario de los servicios de salud."
   },
-  "Ley 56/2003": {
-   "tipo": "Ley",
-   "num": 56,
-   "fecha": "2003-12-16",
-   "ref": "BOE-A-2003-23102",
-   "titulo": "Ley 56/2003, de 16 de diciembre, de Empleo."
-  },
   "Ley 57/2003": {
    "tipo": "Ley",
    "num": 57,
    "fecha": "2003-12-16",
    "ref": "BOE-A-2003-23103",
    "titulo": "Ley 57/2003, de 16 de diciembre, de medidas para la modernización del gobierno local."
+  },
+  "Ley 56/2003": {
+   "tipo": "Ley",
+   "num": 56,
+   "fecha": "2003-12-16",
+   "ref": "BOE-A-2003-23102",
+   "titulo": "Ley 56/2003, de 16 de diciembre, de Empleo."
   },
   "Ley 58/2003": {
    "tipo": "Ley",
@@ -16572,13 +16572,6 @@
    "ref": "BOE-A-2010-20050",
    "titulo": "Ley 41/2010, de 29 de diciembre, de protección del medio marino."
   },
-  "Ley 42/2010": {
-   "tipo": "Ley",
-   "num": 42,
-   "fecha": "2010-12-30",
-   "ref": "BOE-A-2010-20138",
-   "titulo": "Ley 42/2010, de 30 de diciembre, por la que se modifica la Ley 28/2005, de 26 de diciembre, de medidas sanitarias frente al tabaquismo y reguladora de la venta, el suministro, el consumo y la publicid"
-  },
   "Ley 43/2010": {
    "tipo": "Ley",
    "num": 43,
@@ -16592,6 +16585,13 @@
    "fecha": "2010-12-30",
    "ref": "BOE-A-2010-20140",
    "titulo": "Ley 44/2010, de 30 de diciembre, de aguas canarias."
+  },
+  "Ley 42/2010": {
+   "tipo": "Ley",
+   "num": 42,
+   "fecha": "2010-12-30",
+   "ref": "BOE-A-2010-20138",
+   "titulo": "Ley 42/2010, de 30 de diciembre, por la que se modifica la Ley 28/2005, de 26 de diciembre, de medidas sanitarias frente al tabaquismo y reguladora de la venta, el suministro, el consumo y la publicid"
   },
   "Ley Orgánica 1/2011": {
    "tipo": "Ley Orgánica",
@@ -18147,13 +18147,6 @@
    "ref": "BOE-A-2014-12030",
    "titulo": "Ley 24/2014, de 20 de noviembre, por la que se crea el Consejo General de Colegios de Terapeutas Ocupacionales."
   },
-  "Ley 25/2014": {
-   "tipo": "Ley",
-   "num": 25,
-   "fecha": "2014-11-27",
-   "ref": "BOE-A-2014-12326",
-   "titulo": "Ley 25/2014, de 27 de noviembre, de Tratados y otros Acuerdos Internacionales."
-  },
   "Ley 26/2014": {
    "tipo": "Ley",
    "num": 26,
@@ -18174,6 +18167,13 @@
    "fecha": "2014-11-27",
    "ref": "BOE-A-2014-12329",
    "titulo": "Ley 28/2014, de 27 de noviembre, por la que se modifican la Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido, la Ley 20/1991, de 7 de junio, de modificación de los aspectos fiscale"
+  },
+  "Ley 25/2014": {
+   "tipo": "Ley",
+   "num": 25,
+   "fecha": "2014-11-27",
+   "ref": "BOE-A-2014-12326",
+   "titulo": "Ley 25/2014, de 27 de noviembre, de Tratados y otros Acuerdos Internacionales."
   },
   "Ley 29/2014": {
    "tipo": "Ley",
@@ -21759,13 +21759,6 @@
    "ref": "BOE-A-2026-23104",
    "titulo": "Real Decreto-ley 32/2026, de 3 de noviembre, de ayudas a las víctimas del accidente ferroviario de Urda (Toledo) y por el que se garantiza la accesibilidad equitativa a bienes y servicios en situacion"
   },
-  "Real Decreto-ley 33/2026": {
-   "tipo": "Real Decreto-ley",
-   "num": 33,
-   "fecha": "2026-11-10",
-   "ref": "BOE-A-2026-23602",
-   "titulo": "Real Decreto-ley 33/2026, de 10 de noviembre, por el que se adoptan medidas urgentes en respuesta a los daños causados por las inundaciones y otros sucesos acaecidos entre los días 17 y 19 de octubre "
-  },
   "Real Decreto-ley 34/2026": {
    "tipo": "Real Decreto-ley",
    "num": 34,
@@ -21786,6 +21779,13 @@
    "fecha": "2026-11-10",
    "ref": "BOE-A-2026-23605",
    "titulo": "Real Decreto-ley 36/2026, de 10 de noviembre, de medidas para el adecuado despliegue de la reforma del Sistema para la Autonomía y Atención a la Dependencia."
+  },
+  "Real Decreto-ley 33/2026": {
+   "tipo": "Real Decreto-ley",
+   "num": 33,
+   "fecha": "2026-11-10",
+   "ref": "BOE-A-2026-23602",
+   "titulo": "Real Decreto-ley 33/2026, de 10 de noviembre, por el que se adoptan medidas urgentes en respuesta a los daños causados por las inundaciones y otros sucesos acaecidos entre los días 17 y 19 de octubre "
   },
   "Real Decreto-ley 39/2026": {
    "tipo": "Real Decreto-ley",
