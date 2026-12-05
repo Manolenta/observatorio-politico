@@ -1,5 +1,5 @@
 {
- "extraido": "2026-12-04T15:57:34+01:00",
+ "extraido": "2026-12-05T16:47:27+01:00",
  "fuente": "https://www.boe.es/buscar/boe.php",
  "nota": "Normas de la Jefatura del Estado en Sección I del BOE cuyo título empieza por 'Ley', 'Ley Orgánica' o 'Real Decreto-ley'; asignadas por fecha de la disposición. RDL derogados = 'Acuerdo de derogación' publicado por el Congreso (no convalidados).",
  "por_legislatura": [
@@ -231,7 +231,7 @@
   {
    "legislatura": "XV",
    "inicio": "2023-08-17",
-   "fin": "2026-12-04",
+   "fin": "2026-12-05",
    "gobierno": "Sánchez (PSOE-Sumar)",
    "años": 3.3,
    "leyes_ordinarias": 21,
@@ -1295,7 +1295,7 @@
    "año": 2026,
    "tipo": "normas",
    "url": "https://www.boe.es/buscar/boe.php?campo%5B0%5D=ORIS&dato%5B0%5D%5B1%5D=1&operador%5B0%5D=and&campo%5B1%5D=TITULOS&dato%5B1%5D=ley&operador%5B1%5D=and&operador%5B6%5D=and&campo%5B6%5D=FPU&dato%5B6%5D%5B0%5D=2026-01-01&dato%5B6%5D%5B1%5D=2026-12-31&page_hits=2000&sort_field%5B0%5D=FPU&sort_order%5B0%5D=asc&accion=Buscar",
-   "resultados": 360
+   "resultados": 363
   },
   {
    "año": 2026,
@@ -4238,19 +4238,19 @@
    "ref": "BOE-A-1981-9346",
    "titulo": "Real Decreto-ley 7/1981, de 24 de abril, sobre aplazamiento excepcional de determinadas cuotas empresariales del Régimen Especial Agrario de la Seguridad Social."
   },
-  "Ley 7/1981": {
-   "tipo": "Ley",
-   "num": 7,
-   "fecha": "1981-03-25",
-   "ref": "BOE-A-1981-9565",
-   "titulo": "Ley 7/1981, de 25 de marzo, reguladora del canon sobre la producción de la energía eléctrica."
-  },
   "Ley Orgánica 1/1981": {
    "tipo": "Ley Orgánica",
    "num": 1,
    "fecha": "1981-04-06",
    "ref": "BOE-A-1981-9564",
    "titulo": "Ley Orgánica 1/1981, de 6 de abril, de Estatuto de Autonomía para Galicia."
+  },
+  "Ley 7/1981": {
+   "tipo": "Ley",
+   "num": 7,
+   "fecha": "1981-03-25",
+   "ref": "BOE-A-1981-9565",
+   "titulo": "Ley 7/1981, de 25 de marzo, reguladora del canon sobre la producción de la energía eléctrica."
   },
   "Real Decreto-ley 8/1981": {
    "tipo": "Real Decreto-ley",
@@ -4882,19 +4882,19 @@
    "ref": "BOE-A-1982-12016",
    "titulo": "Ley 17/1982, de 21 de mayo, de creación de nuevos Juzgados en Cataluña y en el País Vasco."
   },
-  "Ley 19/1982": {
-   "tipo": "Ley",
-   "num": 19,
-   "fecha": "1982-05-26",
-   "ref": "BOE-A-1982-13819",
-   "titulo": "Ley 19/1982, de 26 de mayo, sobre contratación de productos agrarios."
-  },
   "Ley 18/1982": {
    "tipo": "Ley",
    "num": 18,
    "fecha": "1982-05-26",
    "ref": "BOE-A-1982-13818",
    "titulo": "Ley 18/1982, de 26 de mayo, sobre régimen fiscal de agrupaciones y uniones temporales de Empresas y de las Sociedades de desarrollo industrial regional."
+  },
+  "Ley 19/1982": {
+   "tipo": "Ley",
+   "num": 19,
+   "fecha": "1982-05-26",
+   "ref": "BOE-A-1982-13819",
+   "titulo": "Ley 19/1982, de 26 de mayo, sobre contratación de productos agrarios."
   },
   "Ley Orgánica 3/1982": {
    "tipo": "Ley Orgánica",
@@ -4951,6 +4951,13 @@
    "fecha": "1982-06-16",
    "ref": "BOE-A-1982-16315",
    "titulo": "Ley 24/1982, de 16 de junio, sobre prácticas y enseñanzas sanitarias especializadas."
+  },
+  "Ley Orgánica 5/1982": {
+   "tipo": "Ley Orgánica",
+   "num": 5,
+   "fecha": "1982-07-01",
+   "ref": "BOE-A-1982-17235",
+   "titulo": "Ley Orgánica 5/1982, de 1 de julio, de Estatuto de Autonomía de la Comunidad Valenciana."
   },
   "Ley 25/1982": {
    "tipo": "Ley",
@@ -5014,13 +5021,6 @@
    "fecha": "1982-07-01",
    "ref": "BOE-A-1982-17244",
    "titulo": "Ley 33/1982, de 1 de julio, sobre concesión de un suplemento de crédito por importe de pesetas 18.000.000.000 al presupuesto en vigor del Ministerio de Industria y Energía, para dotar al Instituto Nac"
-  },
-  "Ley Orgánica 5/1982": {
-   "tipo": "Ley Orgánica",
-   "num": 5,
-   "fecha": "1982-07-01",
-   "ref": "BOE-A-1982-17235",
-   "titulo": "Ley Orgánica 5/1982, de 1 de julio, de Estatuto de Autonomía de la Comunidad Valenciana."
   },
   "Ley Orgánica 6/1982": {
    "tipo": "Ley Orgánica",
@@ -5141,6 +5141,20 @@
    "ref": "BOE-A-1982-19490",
    "titulo": "Ley Orgánica 7/1982, de 13 de julio, que modifica la legislación vigente en materia de contrabando y regula los delitos e infracciones administrativas en la materia."
   },
+  "Ley 49/1982": {
+   "tipo": "Ley",
+   "num": 49,
+   "fecha": "1982-07-03",
+   "ref": "BOE-A-1982-19491",
+   "titulo": "Ley 49/1982, de 3 de julio, sobre concesión de un crédito extraordinario por importe de 330.464.405 pesetas, para satisfacer los gastos ocasionados por la celebración de la elección del Parlamento Gal"
+  },
+  "Ley 50/1982": {
+   "tipo": "Ley",
+   "num": 50,
+   "fecha": "1982-07-03",
+   "ref": "BOE-A-1982-19492",
+   "titulo": "Ley 50/1982, de 3 de julio, sobre concesión de un crédito extraordinario por importe de pesetas 1.306.136.805, al Presupuesto en vigor del Ministerio de Transportes y Comunicaciones, para atender el m"
+  },
   "Ley 51/1982": {
    "tipo": "Ley",
    "num": 51,
@@ -5162,33 +5176,12 @@
    "ref": "BOE-A-1982-19495",
    "titulo": "Ley 53/1982, de 13 de julio, sobre infracciones que en materia de pesca marítima cometan los buques extranjeros en las aguas bajo jurisdicción española y los buques españoles, cualesquiera que sean el"
   },
-  "Ley 49/1982": {
-   "tipo": "Ley",
-   "num": 49,
-   "fecha": "1982-07-03",
-   "ref": "BOE-A-1982-19491",
-   "titulo": "Ley 49/1982, de 3 de julio, sobre concesión de un crédito extraordinario por importe de 330.464.405 pesetas, para satisfacer los gastos ocasionados por la celebración de la elección del Parlamento Gal"
-  },
-  "Ley 50/1982": {
-   "tipo": "Ley",
-   "num": 50,
-   "fecha": "1982-07-03",
-   "ref": "BOE-A-1982-19492",
-   "titulo": "Ley 50/1982, de 3 de julio, sobre concesión de un crédito extraordinario por importe de pesetas 1.306.136.805, al Presupuesto en vigor del Ministerio de Transportes y Comunicaciones, para atender el m"
-  },
   "Ley Orgánica 8/1982": {
    "tipo": "Ley Orgánica",
    "num": 8,
    "fecha": "1982-08-10",
    "ref": "BOE-A-1982-20819",
    "titulo": "Ley Orgánica 8/1982, de 10 de agosto, de Estatuto de Autonomía de Aragón."
-  },
-  "Ley Orgánica 9/1982": {
-   "tipo": "Ley Orgánica",
-   "num": 9,
-   "fecha": "1982-08-10",
-   "ref": "BOE-A-1982-20820",
-   "titulo": "Ley Orgánica 9/1982, de 10 de agosto, de Estatuto de Autonomía de Castilla-La Mancha."
   },
   "Ley Orgánica 10/1982": {
    "tipo": "Ley Orgánica",
@@ -5217,6 +5210,13 @@
    "fecha": "1982-08-10",
    "ref": "BOE-A-1982-20824",
    "titulo": "Ley Orgánica 13/1982, de 10 de agosto, de reintegración y amejoramiento del Régimen Foral de Navarra."
+  },
+  "Ley Orgánica 9/1982": {
+   "tipo": "Ley Orgánica",
+   "num": 9,
+   "fecha": "1982-08-10",
+   "ref": "BOE-A-1982-20820",
+   "titulo": "Ley Orgánica 9/1982, de 10 de agosto, de Estatuto de Autonomía de Castilla-La Mancha."
   },
   "Real Decreto-ley 12/1982": {
    "tipo": "Real Decreto-ley",
@@ -8865,6 +8865,13 @@
    "ref": "BOE-A-1992-25817",
    "titulo": "Ley Orgánica 7/1992, de 20 de noviembre, por la que se fija la edad de jubilación de Jueces y Magistrados y se integra diverso personal médico en el Cuerpo de Médicos Forenses."
   },
+  "Ley 27/1992": {
+   "tipo": "Ley",
+   "num": 27,
+   "fecha": "1992-11-24",
+   "ref": "BOE-A-1992-26146",
+   "titulo": "Ley 27/1992, de 24 de noviembre, de Puertos del Estado y de la Marina Mercante."
+  },
   "Ley 28/1992": {
    "tipo": "Ley",
    "num": 28,
@@ -8878,13 +8885,6 @@
    "fecha": "1992-11-24",
    "ref": "BOE-A-1992-26148",
    "titulo": "Ley 29/1992, de 24 de noviembre, sobre concesión de un crédito extraordinario por importe de 1.324.761.828 pesetas para el abono al personal caminero del Estado en activo de diferencias retributivas p"
-  },
-  "Ley 27/1992": {
-   "tipo": "Ley",
-   "num": 27,
-   "fecha": "1992-11-24",
-   "ref": "BOE-A-1992-26146",
-   "titulo": "Ley 27/1992, de 24 de noviembre, de Puertos del Estado y de la Marina Mercante."
   },
   "Ley 30/1992": {
    "tipo": "Ley",
@@ -8956,19 +8956,19 @@
    "ref": "BOE-A-1992-28739",
    "titulo": "Ley 36/1992, de 28 de diciembre, sobre modificación del Estatuto de los Trabajadores en materia de indemnización en los supuestos de extinción contractual por jubilación del empresario."
   },
-  "Ley 38/1992": {
-   "tipo": "Ley",
-   "num": 38,
-   "fecha": "1992-12-28",
-   "ref": "BOE-A-1992-28741",
-   "titulo": "Ley 38/1992, de 28 de diciembre, de Impuestos Especiales."
-  },
   "Ley 37/1992": {
    "tipo": "Ley",
    "num": 37,
    "fecha": "1992-12-28",
    "ref": "BOE-A-1992-28740",
    "titulo": "Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido."
+  },
+  "Ley 38/1992": {
+   "tipo": "Ley",
+   "num": 38,
+   "fecha": "1992-12-28",
+   "ref": "BOE-A-1992-28741",
+   "titulo": "Ley 38/1992, de 28 de diciembre, de Impuestos Especiales."
   },
   "Ley 39/1992": {
    "tipo": "Ley",
@@ -13933,19 +13933,19 @@
    "ref": "BOE-A-2003-20976",
    "titulo": "Ley 37/2003, de 17 de noviembre, del Ruido."
   },
-  "Ley 39/2003": {
-   "tipo": "Ley",
-   "num": 39,
-   "fecha": "2003-11-17",
-   "ref": "BOE-A-2003-20978",
-   "titulo": "Ley 39/2003, de 17 de noviembre, del Sector Ferroviario."
-  },
   "Ley 38/2003": {
    "tipo": "Ley",
    "num": 38,
    "fecha": "2003-11-17",
    "ref": "BOE-A-2003-20977",
    "titulo": "Ley 38/2003, de 17 de noviembre, General de Subvenciones."
+  },
+  "Ley 39/2003": {
+   "tipo": "Ley",
+   "num": 39,
+   "fecha": "2003-11-17",
+   "ref": "BOE-A-2003-20978",
+   "titulo": "Ley 39/2003, de 17 de noviembre, del Sector Ferroviario."
   },
   "Ley 40/2003": {
    "tipo": "Ley",
@@ -14108,19 +14108,19 @@
    "ref": "BOE-A-2003-23101",
    "titulo": "Ley 55/2003, de 16 de diciembre, del Estatuto Marco del personal estatutario de los servicios de salud."
   },
-  "Ley 57/2003": {
-   "tipo": "Ley",
-   "num": 57,
-   "fecha": "2003-12-16",
-   "ref": "BOE-A-2003-23103",
-   "titulo": "Ley 57/2003, de 16 de diciembre, de medidas para la modernización del gobierno local."
-  },
   "Ley 56/2003": {
    "tipo": "Ley",
    "num": 56,
    "fecha": "2003-12-16",
    "ref": "BOE-A-2003-23102",
    "titulo": "Ley 56/2003, de 16 de diciembre, de Empleo."
+  },
+  "Ley 57/2003": {
+   "tipo": "Ley",
+   "num": 57,
+   "fecha": "2003-12-16",
+   "ref": "BOE-A-2003-23103",
+   "titulo": "Ley 57/2003, de 16 de diciembre, de medidas para la modernización del gobierno local."
   },
   "Ley 58/2003": {
    "tipo": "Ley",
@@ -15494,19 +15494,19 @@
    "ref": "BOE-A-2007-19322",
    "titulo": "Ley 33/2007, de 7 de noviembre, de reforma de la Ley 15/1980, de 22 de abril, de creación del Consejo de Seguridad Nuclear."
   },
-  "Ley 35/2007": {
-   "tipo": "Ley",
-   "num": 35,
-   "fecha": "2007-11-15",
-   "ref": "BOE-A-2007-19745",
-   "titulo": "Ley 35/2007, de 15 de noviembre, por la que se establece la deducción por nacimiento o adopción en el Impuesto sobre la Renta de las Personas Físicas y la prestación económica de pago único de la Segu"
-  },
   "Ley 34/2007": {
    "tipo": "Ley",
    "num": 34,
    "fecha": "2007-11-15",
    "ref": "BOE-A-2007-19744",
    "titulo": "Ley 34/2007, de 15 de noviembre, de calidad del aire y protección de la atmósfera."
+  },
+  "Ley 35/2007": {
+   "tipo": "Ley",
+   "num": 35,
+   "fecha": "2007-11-15",
+   "ref": "BOE-A-2007-19745",
+   "titulo": "Ley 35/2007, de 15 de noviembre, por la que se establece la deducción por nacimiento o adopción en el Impuesto sobre la Renta de las Personas Físicas y la prestación económica de pago único de la Segu"
   },
   "Ley 36/2007": {
    "tipo": "Ley",
@@ -16572,6 +16572,13 @@
    "ref": "BOE-A-2010-20050",
    "titulo": "Ley 41/2010, de 29 de diciembre, de protección del medio marino."
   },
+  "Ley 42/2010": {
+   "tipo": "Ley",
+   "num": 42,
+   "fecha": "2010-12-30",
+   "ref": "BOE-A-2010-20138",
+   "titulo": "Ley 42/2010, de 30 de diciembre, por la que se modifica la Ley 28/2005, de 26 de diciembre, de medidas sanitarias frente al tabaquismo y reguladora de la venta, el suministro, el consumo y la publicid"
+  },
   "Ley 43/2010": {
    "tipo": "Ley",
    "num": 43,
@@ -16586,20 +16593,6 @@
    "ref": "BOE-A-2010-20140",
    "titulo": "Ley 44/2010, de 30 de diciembre, de aguas canarias."
   },
-  "Ley 42/2010": {
-   "tipo": "Ley",
-   "num": 42,
-   "fecha": "2010-12-30",
-   "ref": "BOE-A-2010-20138",
-   "titulo": "Ley 42/2010, de 30 de diciembre, por la que se modifica la Ley 28/2005, de 26 de diciembre, de medidas sanitarias frente al tabaquismo y reguladora de la venta, el suministro, el consumo y la publicid"
-  },
-  "Ley Orgánica 1/2011": {
-   "tipo": "Ley Orgánica",
-   "num": 1,
-   "fecha": "2011-01-28",
-   "ref": "BOE-A-2011-1638",
-   "titulo": "Ley Orgánica 1/2011, de 28 de enero, de reforma del Estatuto de Autonomía de la Comunidad Autónoma de Extremadura."
-  },
   "Ley Orgánica 2/2011": {
    "tipo": "Ley Orgánica",
    "num": 2,
@@ -16613,6 +16606,13 @@
    "fecha": "2011-01-28",
    "ref": "BOE-A-2011-1640",
    "titulo": "Ley Orgánica 3/2011, de 28 de enero, por la que se modifica la Ley Orgánica 5/1985, de 19 de junio, del Régimen Electoral General."
+  },
+  "Ley Orgánica 1/2011": {
+   "tipo": "Ley Orgánica",
+   "num": 1,
+   "fecha": "2011-01-28",
+   "ref": "BOE-A-2011-1638",
+   "titulo": "Ley Orgánica 1/2011, de 28 de enero, de reforma del Estatuto de Autonomía de la Comunidad Autónoma de Extremadura."
   },
   "Real Decreto-ley 1/2011": {
    "tipo": "Real Decreto-ley",
@@ -18077,19 +18077,19 @@
    "ref": "BOE-A-2014-10059",
    "titulo": "Real Decreto-ley 13/2014, de 3 de octubre, por el que se adoptan medidas urgentes en relación con el sistema gasista y la titularidad de centrales nucleares."
   },
-  "Ley 19/2014": {
-   "tipo": "Ley",
-   "num": 19,
-   "fecha": "2014-10-15",
-   "ref": "BOE-A-2014-10518",
-   "titulo": "Ley 19/2014, de 15 de octubre, por la que se crea el Consejo General de Colegios Oficiales de Dietistas-Nutricionistas."
-  },
   "Ley 18/2014": {
    "tipo": "Ley",
    "num": 18,
    "fecha": "2014-10-15",
    "ref": "BOE-A-2014-10517",
    "titulo": "Ley 18/2014, de 15 de octubre, de aprobación de medidas urgentes para el crecimiento, la competitividad y la eficiencia."
+  },
+  "Ley 19/2014": {
+   "tipo": "Ley",
+   "num": 19,
+   "fecha": "2014-10-15",
+   "ref": "BOE-A-2014-10518",
+   "titulo": "Ley 19/2014, de 15 de octubre, por la que se crea el Consejo General de Colegios Oficiales de Dietistas-Nutricionistas."
   },
   "Ley Orgánica 6/2014": {
    "tipo": "Ley Orgánica",
@@ -18147,6 +18147,13 @@
    "ref": "BOE-A-2014-12030",
    "titulo": "Ley 24/2014, de 20 de noviembre, por la que se crea el Consejo General de Colegios de Terapeutas Ocupacionales."
   },
+  "Ley 25/2014": {
+   "tipo": "Ley",
+   "num": 25,
+   "fecha": "2014-11-27",
+   "ref": "BOE-A-2014-12326",
+   "titulo": "Ley 25/2014, de 27 de noviembre, de Tratados y otros Acuerdos Internacionales."
+  },
   "Ley 26/2014": {
    "tipo": "Ley",
    "num": 26,
@@ -18167,13 +18174,6 @@
    "fecha": "2014-11-27",
    "ref": "BOE-A-2014-12329",
    "titulo": "Ley 28/2014, de 27 de noviembre, por la que se modifican la Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido, la Ley 20/1991, de 7 de junio, de modificación de los aspectos fiscale"
-  },
-  "Ley 25/2014": {
-   "tipo": "Ley",
-   "num": 25,
-   "fecha": "2014-11-27",
-   "ref": "BOE-A-2014-12326",
-   "titulo": "Ley 25/2014, de 27 de noviembre, de Tratados y otros Acuerdos Internacionales."
   },
   "Ley 29/2014": {
    "tipo": "Ley",
@@ -21759,6 +21759,13 @@
    "ref": "BOE-A-2026-23104",
    "titulo": "Real Decreto-ley 32/2026, de 3 de noviembre, de ayudas a las víctimas del accidente ferroviario de Urda (Toledo) y por el que se garantiza la accesibilidad equitativa a bienes y servicios en situacion"
   },
+  "Real Decreto-ley 33/2026": {
+   "tipo": "Real Decreto-ley",
+   "num": 33,
+   "fecha": "2026-11-10",
+   "ref": "BOE-A-2026-23602",
+   "titulo": "Real Decreto-ley 33/2026, de 10 de noviembre, por el que se adoptan medidas urgentes en respuesta a los daños causados por las inundaciones y otros sucesos acaecidos entre los días 17 y 19 de octubre "
+  },
   "Real Decreto-ley 34/2026": {
    "tipo": "Real Decreto-ley",
    "num": 34,
@@ -21780,20 +21787,6 @@
    "ref": "BOE-A-2026-23605",
    "titulo": "Real Decreto-ley 36/2026, de 10 de noviembre, de medidas para el adecuado despliegue de la reforma del Sistema para la Autonomía y Atención a la Dependencia."
   },
-  "Real Decreto-ley 33/2026": {
-   "tipo": "Real Decreto-ley",
-   "num": 33,
-   "fecha": "2026-11-10",
-   "ref": "BOE-A-2026-23602",
-   "titulo": "Real Decreto-ley 33/2026, de 10 de noviembre, por el que se adoptan medidas urgentes en respuesta a los daños causados por las inundaciones y otros sucesos acaecidos entre los días 17 y 19 de octubre "
-  },
-  "Real Decreto-ley 39/2026": {
-   "tipo": "Real Decreto-ley",
-   "num": 39,
-   "fecha": "2026-11-17",
-   "ref": "BOE-A-2026-24121",
-   "titulo": "Real Decreto-ley 39/2026, de 17 de noviembre, por el que se modifican el texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre; "
-  },
   "Real Decreto-ley 37/2026": {
    "tipo": "Real Decreto-ley",
    "num": 37,
@@ -21808,12 +21801,12 @@
    "ref": "BOE-A-2026-24120",
    "titulo": "Real Decreto-ley 38/2026, de 17 de noviembre, por el que se adoptan medidas relativas a los recursos de los sistemas de financiación territorial y medidas fiscales urgentes para evitar la tributación "
   },
-  "Real Decreto-ley 41/2026": {
+  "Real Decreto-ley 39/2026": {
    "tipo": "Real Decreto-ley",
-   "num": 41,
-   "fecha": "2026-11-20",
-   "ref": "BOE-A-2026-24438",
-   "titulo": "Real Decreto-ley 41/2026, de 20 de noviembre, por el que se modifica la Ley 1/2005, de 9 de marzo, por la que se regula el régimen del comercio de derechos de emisión de gases de efecto invernadero."
+   "num": 39,
+   "fecha": "2026-11-17",
+   "ref": "BOE-A-2026-24121",
+   "titulo": "Real Decreto-ley 39/2026, de 17 de noviembre, por el que se modifican el texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre; "
   },
   "Real Decreto-ley 40/2026": {
    "tipo": "Real Decreto-ley",
@@ -21821,6 +21814,13 @@
    "fecha": "2026-11-20",
    "ref": "BOE-A-2026-24437",
    "titulo": "Real Decreto-ley 40/2026, de 20 de noviembre, de medidas urgentes para el impulso de la competitividad y la soberanía tecnológica en el ámbito científico e investigador."
+  },
+  "Real Decreto-ley 41/2026": {
+   "tipo": "Real Decreto-ley",
+   "num": 41,
+   "fecha": "2026-11-20",
+   "ref": "BOE-A-2026-24438",
+   "titulo": "Real Decreto-ley 41/2026, de 20 de noviembre, por el que se modifica la Ley 1/2005, de 9 de marzo, por la que se regula el régimen del comercio de derechos de emisión de gases de efecto invernadero."
   },
   "Real Decreto-ley 42/2026": {
    "tipo": "Real Decreto-ley",
@@ -25122,6 +25122,10 @@
    "fecha": "2026-11-17",
    "ref_acuerdo": "BOE-A-2026-25020"
   },
+  "Real Decreto-ley 38/2026": {
+   "fecha": "2026-11-17",
+   "ref_acuerdo": "BOE-A-2026-25021"
+  },
   "Real Decreto-ley 39/2026": {
    "fecha": "2026-11-17",
    "ref_acuerdo": "BOE-A-2026-25022"
@@ -25129,10 +25133,6 @@
   "Real Decreto-ley 40/2026": {
    "fecha": "2026-11-20",
    "ref_acuerdo": "BOE-A-2026-25023"
-  },
-  "Real Decreto-ley 38/2026": {
-   "fecha": "2026-11-17",
-   "ref_acuerdo": "BOE-A-2026-25021"
   },
   "Real Decreto-ley 41/2026": {
    "fecha": "2026-11-20",
