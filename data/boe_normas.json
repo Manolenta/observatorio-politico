@@ -1,5 +1,5 @@
 {
- "extraido": "2026-12-05T16:47:27+01:00",
+ "extraido": "2026-12-06T16:46:15+01:00",
  "fuente": "https://www.boe.es/buscar/boe.php",
  "nota": "Normas de la Jefatura del Estado en Sección I del BOE cuyo título empieza por 'Ley', 'Ley Orgánica' o 'Real Decreto-ley'; asignadas por fecha de la disposición. RDL derogados = 'Acuerdo de derogación' publicado por el Congreso (no convalidados).",
  "por_legislatura": [
@@ -231,7 +231,7 @@
   {
    "legislatura": "XV",
    "inicio": "2023-08-17",
-   "fin": "2026-12-05",
+   "fin": "2026-12-06",
    "gobierno": "Sánchez (PSOE-Sumar)",
    "años": 3.3,
    "leyes_ordinarias": 21,
