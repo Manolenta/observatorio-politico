@@ -1,5 +1,5 @@
 {
- "extraido": "2026-12-08T19:37:28+01:00",
+ "extraido": "2026-12-09T22:09:42+01:00",
  "fuente": "https://www.boe.es/buscar/boe.php",
  "nota": "Normas de la Jefatura del Estado en Sección I del BOE cuyo título empieza por 'Ley', 'Ley Orgánica' o 'Real Decreto-ley'; asignadas por fecha de la disposición. RDL derogados = 'Acuerdo de derogación' publicado por el Congreso (no convalidados).",
  "por_legislatura": [
@@ -231,7 +231,7 @@
   {
    "legislatura": "XV",
    "inicio": "2023-08-17",
-   "fin": "2026-12-08",
+   "fin": "2026-12-09",
    "gobierno": "Sánchez (PSOE-Sumar)",
    "años": 3.31,
    "leyes_ordinarias": 21,
@@ -239,7 +239,7 @@
    "rdl": 76,
    "rdl_derogados": 14,
    "rdl_convalidados_publicados": 58,
-   "rdl_por_año": 23.0,
+   "rdl_por_año": 22.9,
    "leyes_por_año": 10.3,
    "ratio_rdl_leyes": 2.24
   }
@@ -1295,7 +1295,7 @@
    "año": 2026,
    "tipo": "normas",
    "url": "https://www.boe.es/buscar/boe.php?campo%5B0%5D=ORIS&dato%5B0%5D%5B1%5D=1&operador%5B0%5D=and&campo%5B1%5D=TITULOS&dato%5B1%5D=ley&operador%5B1%5D=and&operador%5B6%5D=and&campo%5B6%5D=FPU&dato%5B6%5D%5B0%5D=2026-01-01&dato%5B6%5D%5B1%5D=2026-12-31&page_hits=2000&sort_field%5B0%5D=FPU&sort_order%5B0%5D=asc&accion=Buscar",
-   "resultados": 364
+   "resultados": 365
   },
   {
    "año": 2026,
@@ -4189,13 +4189,6 @@
    "ref": "BOE-A-1981-7343",
    "titulo": "Real Decreto-ley 5/1981, de 13 de marzo, por el que se deja en suspenso la publicación de las bases y cuotas declaradas e ingresadas por los Impuestos sobre la Renta y Patrimonio de las Personas Físic"
   },
-  "Ley 2/1981": {
-   "tipo": "Ley",
-   "num": 2,
-   "fecha": "1981-03-25",
-   "ref": "BOE-A-1981-8598",
-   "titulo": "Ley 2/1981, de 25 de marzo, de regulación del mercado hipotecario."
-  },
   "Ley 3/1981": {
    "tipo": "Ley",
    "num": 3,
@@ -4223,6 +4216,13 @@
    "fecha": "1981-03-25",
    "ref": "BOE-A-1981-8602",
    "titulo": "Ley 6/1981, de 25 de marzo, de reclasificación del Parque Nacional de Timanfaya (isla de Lanzarote)."
+  },
+  "Ley 2/1981": {
+   "tipo": "Ley",
+   "num": 2,
+   "fecha": "1981-03-25",
+   "ref": "BOE-A-1981-8598",
+   "titulo": "Ley 2/1981, de 25 de marzo, de regulación del mercado hipotecario."
   },
   "Real Decreto-ley 6/1981": {
    "tipo": "Real Decreto-ley",
@@ -13933,19 +13933,19 @@
    "ref": "BOE-A-2003-20976",
    "titulo": "Ley 37/2003, de 17 de noviembre, del Ruido."
   },
-  "Ley 38/2003": {
-   "tipo": "Ley",
-   "num": 38,
-   "fecha": "2003-11-17",
-   "ref": "BOE-A-2003-20977",
-   "titulo": "Ley 38/2003, de 17 de noviembre, General de Subvenciones."
-  },
   "Ley 39/2003": {
    "tipo": "Ley",
    "num": 39,
    "fecha": "2003-11-17",
    "ref": "BOE-A-2003-20978",
    "titulo": "Ley 39/2003, de 17 de noviembre, del Sector Ferroviario."
+  },
+  "Ley 38/2003": {
+   "tipo": "Ley",
+   "num": 38,
+   "fecha": "2003-11-17",
+   "ref": "BOE-A-2003-20977",
+   "titulo": "Ley 38/2003, de 17 de noviembre, General de Subvenciones."
   },
   "Ley 40/2003": {
    "tipo": "Ley",
@@ -19253,19 +19253,19 @@
    "ref": "BOE-A-2018-14747",
    "titulo": "Real Decreto-ley 16/2018, de 26 de octubre, por el que se adoptan determinadas medidas de lucha contra el tráfico ilícito de personas y mercancías en relación con las embarcaciones utilizadas."
   },
-  "Ley Orgánica 1/2018": {
-   "tipo": "Ley Orgánica",
-   "num": 1,
-   "fecha": "2018-11-05",
-   "ref": "BOE-A-2018-15138",
-   "titulo": "Ley Orgánica 1/2018, de 5 de noviembre, de reforma del Estatuto de Autonomía de Canarias."
-  },
   "Ley 8/2018": {
    "tipo": "Ley",
    "num": 8,
    "fecha": "2018-11-05",
    "ref": "BOE-A-2018-15139",
    "titulo": "Ley 8/2018, de 5 de noviembre, por la que se modifica la Ley 19/1994, de 6 de julio, de modificación del Régimen Económico y Fiscal de Canarias."
+  },
+  "Ley Orgánica 1/2018": {
+   "tipo": "Ley Orgánica",
+   "num": 1,
+   "fecha": "2018-11-05",
+   "ref": "BOE-A-2018-15138",
+   "titulo": "Ley Orgánica 1/2018, de 5 de noviembre, de reforma del Estatuto de Autonomía de Canarias."
   },
   "Real Decreto-ley 17/2018": {
    "tipo": "Real Decreto-ley",
