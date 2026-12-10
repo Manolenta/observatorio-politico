@@ -1,6 +1,18 @@
 {
  "entradas": [
   {
+   "fecha": "2026-12-10T23:56:44+01:00",
+   "n_cambios": 1,
+   "cambios": [
+    {
+     "cifra": "Días en funciones · elecciones 2026-11-29",
+     "antes": 10,
+     "ahora": 11
+    }
+   ],
+   "nota": ""
+  },
+  {
    "fecha": "2026-12-09T22:10:44+01:00",
    "n_cambios": 1,
    "cambios": [
@@ -528,7 +540,7 @@
   "Días en funciones · elecciones 2015-12-20": 315,
   "Días en funciones · elecciones 2019-04-28": 254,
   "Días en funciones · elecciones 2023-07-23": 116,
-  "Días en funciones · elecciones 2026-11-29": 10,
+  "Días en funciones · elecciones 2026-11-29": 11,
   "Retraso CGPJ · renovación 1990-11-06": 21,
   "Retraso CGPJ · renovación 1996-07-23": 260,
   "Retraso CGPJ · renovación 2001-11-06": 106,
@@ -538,6 +550,6 @@
   "RDL tramitados como PL · XV": 43,
   "RDL tramitados como PL · XV · ley": 0
  },
- "ultima_ejecucion": "2026-12-09T22:10:44+01:00",
- "ultima_actualizacion_datos": "2026-12-09T22:10:44+01:00"
+ "ultima_ejecucion": "2026-12-10T23:56:44+01:00",
+ "ultima_actualizacion_datos": "2026-12-10T23:56:44+01:00"
 }

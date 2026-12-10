@@ -1,5 +1,5 @@
 {
- "extraido": "2026-12-09T22:09:42+01:00",
+ "extraido": "2026-12-10T23:55:27+01:00",
  "fuente": "https://www.boe.es/buscar/boe.php",
  "nota": "Normas de la Jefatura del Estado en Sección I del BOE cuyo título empieza por 'Ley', 'Ley Orgánica' o 'Real Decreto-ley'; asignadas por fecha de la disposición. RDL derogados = 'Acuerdo de derogación' publicado por el Congreso (no convalidados).",
  "por_legislatura": [
@@ -231,9 +231,9 @@
   {
    "legislatura": "XV",
    "inicio": "2023-08-17",
-   "fin": "2026-12-09",
+   "fin": "2026-12-10",
    "gobierno": "Sánchez (PSOE-Sumar)",
-   "años": 3.31,
+   "años": 3.32,
    "leyes_ordinarias": 21,
    "leyes_organicas": 13,
    "rdl": 76,
@@ -15305,13 +15305,6 @@
    "ref": "BOE-A-2007-13022",
    "titulo": "Ley Orgánica 8/2007, de 4 de julio, sobre financiación de los partidos políticos."
   },
-  "Ley 16/2007": {
-   "tipo": "Ley",
-   "num": 16,
-   "fecha": "2007-07-04",
-   "ref": "BOE-A-2007-13023",
-   "titulo": "Ley 16/2007, de 4 de julio, de reforma y adaptación de la legislación mercantil en materia contable para su armonización internacional con base en la normativa de la Unión Europea."
-  },
   "Ley 17/2007": {
    "tipo": "Ley",
    "num": 17,
@@ -15325,6 +15318,13 @@
    "fecha": "2007-07-04",
    "ref": "BOE-A-2007-13025",
    "titulo": "Ley 18/2007, de 4 de julio, por la que se procede a la integración de los trabajadores por cuenta propia del Régimen Especial Agrario de la Seguridad Social en el Régimen Especial de la Seguridad Soci"
+  },
+  "Ley 16/2007": {
+   "tipo": "Ley",
+   "num": 16,
+   "fecha": "2007-07-04",
+   "ref": "BOE-A-2007-13023",
+   "titulo": "Ley 16/2007, de 4 de julio, de reforma y adaptación de la legislación mercantil en materia contable para su armonización internacional con base en la normativa de la Unión Europea."
   },
   "Ley 19/2007": {
    "tipo": "Ley",
@@ -15543,19 +15543,19 @@
    "ref": "BOE-A-2007-19880",
    "titulo": "Ley 39/2007, de 19 de noviembre, de la carrera militar."
   },
-  "Ley Orgánica 14/2007": {
-   "tipo": "Ley Orgánica",
-   "num": 14,
-   "fecha": "2007-11-30",
-   "ref": "BOE-A-2007-20635",
-   "titulo": "Ley Orgánica 14/2007, de 30 de noviembre, de reforma del Estatuto de Autonomía de Castilla y León."
-  },
   "Ley Orgánica 15/2007": {
    "tipo": "Ley Orgánica",
    "num": 15,
    "fecha": "2007-11-30",
    "ref": "BOE-A-2007-20636",
    "titulo": "Ley Orgánica 15/2007, de 30 de noviembre, por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal en materia de seguridad vial."
+  },
+  "Ley Orgánica 14/2007": {
+   "tipo": "Ley Orgánica",
+   "num": 14,
+   "fecha": "2007-11-30",
+   "ref": "BOE-A-2007-20635",
+   "titulo": "Ley Orgánica 14/2007, de 30 de noviembre, de reforma del Estatuto de Autonomía de Castilla y León."
   },
   "Ley 40/2007": {
    "tipo": "Ley",
@@ -16222,19 +16222,19 @@
    "ref": "BOE-A-2010-5292",
    "titulo": "Ley 7/2010, de 31 de marzo, General de la Comunicación Audiovisual."
   },
-  "Ley 8/2010": {
-   "tipo": "Ley",
-   "num": 8,
-   "fecha": "2010-03-31",
-   "ref": "BOE-A-2010-5293",
-   "titulo": "Ley 8/2010, de 31 de marzo, por la que se establece el régimen sancionador previsto en los Reglamentos (CE) relativos al registro, a la evaluación, a la autorización y a la restricción de las sustanci"
-  },
   "Real Decreto-ley 5/2010": {
    "tipo": "Real Decreto-ley",
    "num": 5,
    "fecha": "2010-03-31",
    "ref": "BOE-A-2010-5294",
    "titulo": "Real Decreto-ley 5/2010, de 31 de marzo, por el que se amplía la vigencia de determinadas medidas económicas de carácter temporal."
+  },
+  "Ley 8/2010": {
+   "tipo": "Ley",
+   "num": 8,
+   "fecha": "2010-03-31",
+   "ref": "BOE-A-2010-5293",
+   "titulo": "Ley 8/2010, de 31 de marzo, por la que se establece el régimen sancionador previsto en los Reglamentos (CE) relativos al registro, a la evaluación, a la autorización y a la restricción de las sustanci"
   },
   "Real Decreto-ley 6/2010": {
    "tipo": "Real Decreto-ley",
@@ -17531,19 +17531,19 @@
    "ref": "BOE-A-2013-5670",
    "titulo": "Ley 2/2013, de 29 de mayo, de protección y uso sostenible del litoral y de modificación de la Ley 22/1988, de 28 de julio, de Costas."
   },
-  "Ley 3/2013": {
-   "tipo": "Ley",
-   "num": 3,
-   "fecha": "2013-06-04",
-   "ref": "BOE-A-2013-5940",
-   "titulo": "Ley 3/2013, de 4 de junio, de creación de la Comisión Nacional de los Mercados y la Competencia."
-  },
   "Ley 4/2013": {
    "tipo": "Ley",
    "num": 4,
    "fecha": "2013-06-04",
    "ref": "BOE-A-2013-5941",
    "titulo": "Ley 4/2013, de 4 de junio, de medidas de flexibilización y fomento del mercado del alquiler de viviendas."
+  },
+  "Ley 3/2013": {
+   "tipo": "Ley",
+   "num": 3,
+   "fecha": "2013-06-04",
+   "ref": "BOE-A-2013-5940",
+   "titulo": "Ley 3/2013, de 4 de junio, de creación de la Comisión Nacional de los Mercados y la Competencia."
   },
   "Ley 5/2013": {
    "tipo": "Ley",
@@ -18588,19 +18588,19 @@
    "ref": "BOE-A-2015-8564",
    "titulo": "Ley 29/2015, de 30 de julio, de cooperación jurídica internacional en materia civil."
   },
-  "Ley 30/2015": {
-   "tipo": "Ley",
-   "num": 30,
-   "fecha": "2015-09-09",
-   "ref": "BOE-A-2015-9734",
-   "titulo": "Ley 30/2015, de 9 de septiembre, por la que se regula el Sistema de Formación Profesional para el empleo en el ámbito laboral."
-  },
   "Ley 31/2015": {
    "tipo": "Ley",
    "num": 31,
    "fecha": "2015-09-09",
    "ref": "BOE-A-2015-9735",
    "titulo": "Ley 31/2015, de 9 de septiembre, por la que se modifica y actualiza la normativa en materia de autoempleo y se adoptan medidas de fomento y promoción del trabajo autónomo y de la Economía Social."
+  },
+  "Ley 30/2015": {
+   "tipo": "Ley",
+   "num": 30,
+   "fecha": "2015-09-09",
+   "ref": "BOE-A-2015-9734",
+   "titulo": "Ley 30/2015, de 9 de septiembre, por la que se regula el Sistema de Formación Profesional para el empleo en el ámbito laboral."
   },
   "Ley Orgánica 10/2015": {
    "tipo": "Ley Orgánica",
@@ -20954,19 +20954,19 @@
    "ref": "BOE-A-2023-5364",
    "titulo": "Ley Orgánica 1/2023, de 28 de febrero, por la que se modifica la Ley Orgánica 2/2010, de 3 de marzo, de salud sexual y reproductiva y de la interrupción voluntaria del embarazo."
   },
-  "Ley 3/2023": {
-   "tipo": "Ley",
-   "num": 3,
-   "fecha": "2023-02-28",
-   "ref": "BOE-A-2023-5365",
-   "titulo": "Ley 3/2023, de 28 de febrero, de Empleo."
-  },
   "Ley 4/2023": {
    "tipo": "Ley",
    "num": 4,
    "fecha": "2023-02-28",
    "ref": "BOE-A-2023-5366",
    "titulo": "Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI."
+  },
+  "Ley 3/2023": {
+   "tipo": "Ley",
+   "num": 3,
+   "fecha": "2023-02-28",
+   "ref": "BOE-A-2023-5365",
+   "titulo": "Ley 3/2023, de 28 de febrero, de Empleo."
   },
   "Real Decreto-ley 2/2023": {
    "tipo": "Real Decreto-ley",
