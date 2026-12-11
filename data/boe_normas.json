@@ -1,5 +1,5 @@
 {
- "extraido": "2026-12-10T23:55:27+01:00",
+ "extraido": "2026-12-12T00:38:23+01:00",
  "fuente": "https://www.boe.es/buscar/boe.php",
  "nota": "Normas de la Jefatura del Estado en Sección I del BOE cuyo título empieza por 'Ley', 'Ley Orgánica' o 'Real Decreto-ley'; asignadas por fecha de la disposición. RDL derogados = 'Acuerdo de derogación' publicado por el Congreso (no convalidados).",
  "por_legislatura": [
@@ -231,7 +231,7 @@
   {
    "legislatura": "XV",
    "inicio": "2023-08-17",
-   "fin": "2026-12-10",
+   "fin": "2026-12-11",
    "gobierno": "Sánchez (PSOE-Sumar)",
    "años": 3.32,
    "leyes_ordinarias": 21,
@@ -240,7 +240,7 @@
    "rdl_derogados": 14,
    "rdl_convalidados_publicados": 58,
    "rdl_por_año": 22.9,
-   "leyes_por_año": 10.3,
+   "leyes_por_año": 10.2,
    "ratio_rdl_leyes": 2.24
   }
  ],
@@ -9803,19 +9803,19 @@
    "ref": "BOE-A-1994-28967",
    "titulo": "Ley 41/1994, de 30 de diciembre, de Presupuestos Generales del Estado para 1995."
   },
-  "Ley 42/1994": {
-   "tipo": "Ley",
-   "num": 42,
-   "fecha": "1994-12-30",
-   "ref": "BOE-A-1994-28968",
-   "titulo": "Ley 42/1994, de 30 de diciembre, de medidas fiscales, administrativas y de orden social."
-  },
   "Ley 43/1994": {
    "tipo": "Ley",
    "num": 43,
    "fecha": "1994-12-30",
    "ref": "BOE-A-1994-28969",
    "titulo": "Ley 43/1994, de 30 de diciembre, de incorporación al Derecho español de la Directiva 92/100/CEE, de 19 de noviembre de 1992, sobre derechos de alquiler y préstamo y otros derechos afines a los derecho"
+  },
+  "Ley 42/1994": {
+   "tipo": "Ley",
+   "num": 42,
+   "fecha": "1994-12-30",
+   "ref": "BOE-A-1994-28968",
+   "titulo": "Ley 42/1994, de 30 de diciembre, de medidas fiscales, administrativas y de orden social."
   },
   "Real Decreto-ley 1/1995": {
    "tipo": "Real Decreto-ley",
@@ -13982,13 +13982,6 @@
    "ref": "BOE-A-2003-21339",
    "titulo": "Ley 43/2003, de 21 de noviembre, de Montes."
   },
-  "Ley 44/2003": {
-   "tipo": "Ley",
-   "num": 44,
-   "fecha": "2003-11-21",
-   "ref": "BOE-A-2003-21340",
-   "titulo": "Ley 44/2003, de 21 de noviembre, de ordenación de las profesiones sanitarias."
-  },
   "Ley 45/2003": {
    "tipo": "Ley",
    "num": 45,
@@ -14002,6 +13995,13 @@
    "fecha": "2003-11-21",
    "ref": "BOE-A-2003-21342",
    "titulo": "Real Decreto-ley 6/2003, de 21 de noviembre, por el que se adoptan medidas urgentes para reparar los daños producidos por los incendios que afectaron a la Comunidad Autónoma de Extremadura durante el "
+  },
+  "Ley 44/2003": {
+   "tipo": "Ley",
+   "num": 44,
+   "fecha": "2003-11-21",
+   "ref": "BOE-A-2003-21340",
+   "titulo": "Ley 44/2003, de 21 de noviembre, de ordenación de las profesiones sanitarias."
   },
   "Ley Orgánica 15/2003": {
    "tipo": "Ley Orgánica",

@@ -3,6 +3,9 @@
 Generado automáticamente por `scripts/changelog.py` en cada actualización: solo se anotan las cifras que cambian.
 Los cambios de código y metodología están en el historial de git.
 
+## 2026-12-12 00:39 (hora de Madrid) · 1 cifras
+- Días en funciones · elecciones 2026-11-29: 11 → 12
+
 ## 2026-12-10 23:56 (hora de Madrid) · 1 cifras
 - Días en funciones · elecciones 2026-11-29: 10 → 11
 
