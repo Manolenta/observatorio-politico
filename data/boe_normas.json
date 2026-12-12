@@ -1,5 +1,5 @@
 {
- "extraido": "2026-12-12T00:38:23+01:00",
+ "extraido": "2026-12-12T23:19:52+01:00",
  "fuente": "https://www.boe.es/buscar/boe.php",
  "nota": "Normas de la Jefatura del Estado en Sección I del BOE cuyo título empieza por 'Ley', 'Ley Orgánica' o 'Real Decreto-ley'; asignadas por fecha de la disposición. RDL derogados = 'Acuerdo de derogación' publicado por el Congreso (no convalidados).",
  "por_legislatura": [
@@ -231,7 +231,7 @@
   {
    "legislatura": "XV",
    "inicio": "2023-08-17",
-   "fin": "2026-12-11",
+   "fin": "2026-12-12",
    "gobierno": "Sánchez (PSOE-Sumar)",
    "años": 3.32,
    "leyes_ordinarias": 21,
@@ -1295,7 +1295,7 @@
    "año": 2026,
    "tipo": "normas",
    "url": "https://www.boe.es/buscar/boe.php?campo%5B0%5D=ORIS&dato%5B0%5D%5B1%5D=1&operador%5B0%5D=and&campo%5B1%5D=TITULOS&dato%5B1%5D=ley&operador%5B1%5D=and&operador%5B6%5D=and&campo%5B6%5D=FPU&dato%5B6%5D%5B0%5D=2026-01-01&dato%5B6%5D%5B1%5D=2026-12-31&page_hits=2000&sort_field%5B0%5D=FPU&sort_order%5B0%5D=asc&accion=Buscar",
-   "resultados": 365
+   "resultados": 366
   },
   {
    "año": 2026,
@@ -4189,6 +4189,13 @@
    "ref": "BOE-A-1981-7343",
    "titulo": "Real Decreto-ley 5/1981, de 13 de marzo, por el que se deja en suspenso la publicación de las bases y cuotas declaradas e ingresadas por los Impuestos sobre la Renta y Patrimonio de las Personas Físic"
   },
+  "Ley 2/1981": {
+   "tipo": "Ley",
+   "num": 2,
+   "fecha": "1981-03-25",
+   "ref": "BOE-A-1981-8598",
+   "titulo": "Ley 2/1981, de 25 de marzo, de regulación del mercado hipotecario."
+  },
   "Ley 3/1981": {
    "tipo": "Ley",
    "num": 3,
@@ -4216,13 +4223,6 @@
    "fecha": "1981-03-25",
    "ref": "BOE-A-1981-8602",
    "titulo": "Ley 6/1981, de 25 de marzo, de reclasificación del Parque Nacional de Timanfaya (isla de Lanzarote)."
-  },
-  "Ley 2/1981": {
-   "tipo": "Ley",
-   "num": 2,
-   "fecha": "1981-03-25",
-   "ref": "BOE-A-1981-8598",
-   "titulo": "Ley 2/1981, de 25 de marzo, de regulación del mercado hipotecario."
   },
   "Real Decreto-ley 6/1981": {
    "tipo": "Real Decreto-ley",
@@ -5183,6 +5183,13 @@
    "ref": "BOE-A-1982-20819",
    "titulo": "Ley Orgánica 8/1982, de 10 de agosto, de Estatuto de Autonomía de Aragón."
   },
+  "Ley Orgánica 9/1982": {
+   "tipo": "Ley Orgánica",
+   "num": 9,
+   "fecha": "1982-08-10",
+   "ref": "BOE-A-1982-20820",
+   "titulo": "Ley Orgánica 9/1982, de 10 de agosto, de Estatuto de Autonomía de Castilla-La Mancha."
+  },
   "Ley Orgánica 10/1982": {
    "tipo": "Ley Orgánica",
    "num": 10,
@@ -5210,13 +5217,6 @@
    "fecha": "1982-08-10",
    "ref": "BOE-A-1982-20824",
    "titulo": "Ley Orgánica 13/1982, de 10 de agosto, de reintegración y amejoramiento del Régimen Foral de Navarra."
-  },
-  "Ley Orgánica 9/1982": {
-   "tipo": "Ley Orgánica",
-   "num": 9,
-   "fecha": "1982-08-10",
-   "ref": "BOE-A-1982-20820",
-   "titulo": "Ley Orgánica 9/1982, de 10 de agosto, de Estatuto de Autonomía de Castilla-La Mancha."
   },
   "Real Decreto-ley 12/1982": {
    "tipo": "Real Decreto-ley",
@@ -9803,19 +9803,19 @@
    "ref": "BOE-A-1994-28967",
    "titulo": "Ley 41/1994, de 30 de diciembre, de Presupuestos Generales del Estado para 1995."
   },
-  "Ley 43/1994": {
-   "tipo": "Ley",
-   "num": 43,
-   "fecha": "1994-12-30",
-   "ref": "BOE-A-1994-28969",
-   "titulo": "Ley 43/1994, de 30 de diciembre, de incorporación al Derecho español de la Directiva 92/100/CEE, de 19 de noviembre de 1992, sobre derechos de alquiler y préstamo y otros derechos afines a los derecho"
-  },
   "Ley 42/1994": {
    "tipo": "Ley",
    "num": 42,
    "fecha": "1994-12-30",
    "ref": "BOE-A-1994-28968",
    "titulo": "Ley 42/1994, de 30 de diciembre, de medidas fiscales, administrativas y de orden social."
+  },
+  "Ley 43/1994": {
+   "tipo": "Ley",
+   "num": 43,
+   "fecha": "1994-12-30",
+   "ref": "BOE-A-1994-28969",
+   "titulo": "Ley 43/1994, de 30 de diciembre, de incorporación al Derecho español de la Directiva 92/100/CEE, de 19 de noviembre de 1992, sobre derechos de alquiler y préstamo y otros derechos afines a los derecho"
   },
   "Real Decreto-ley 1/1995": {
    "tipo": "Real Decreto-ley",
@@ -13933,19 +13933,19 @@
    "ref": "BOE-A-2003-20976",
    "titulo": "Ley 37/2003, de 17 de noviembre, del Ruido."
   },
-  "Ley 39/2003": {
-   "tipo": "Ley",
-   "num": 39,
-   "fecha": "2003-11-17",
-   "ref": "BOE-A-2003-20978",
-   "titulo": "Ley 39/2003, de 17 de noviembre, del Sector Ferroviario."
-  },
   "Ley 38/2003": {
    "tipo": "Ley",
    "num": 38,
    "fecha": "2003-11-17",
    "ref": "BOE-A-2003-20977",
    "titulo": "Ley 38/2003, de 17 de noviembre, General de Subvenciones."
+  },
+  "Ley 39/2003": {
+   "tipo": "Ley",
+   "num": 39,
+   "fecha": "2003-11-17",
+   "ref": "BOE-A-2003-20978",
+   "titulo": "Ley 39/2003, de 17 de noviembre, del Sector Ferroviario."
   },
   "Ley 40/2003": {
    "tipo": "Ley",
@@ -13982,6 +13982,13 @@
    "ref": "BOE-A-2003-21339",
    "titulo": "Ley 43/2003, de 21 de noviembre, de Montes."
   },
+  "Ley 44/2003": {
+   "tipo": "Ley",
+   "num": 44,
+   "fecha": "2003-11-21",
+   "ref": "BOE-A-2003-21340",
+   "titulo": "Ley 44/2003, de 21 de noviembre, de ordenación de las profesiones sanitarias."
+  },
   "Ley 45/2003": {
    "tipo": "Ley",
    "num": 45,
@@ -13995,13 +14002,6 @@
    "fecha": "2003-11-21",
    "ref": "BOE-A-2003-21342",
    "titulo": "Real Decreto-ley 6/2003, de 21 de noviembre, por el que se adoptan medidas urgentes para reparar los daños producidos por los incendios que afectaron a la Comunidad Autónoma de Extremadura durante el "
-  },
-  "Ley 44/2003": {
-   "tipo": "Ley",
-   "num": 44,
-   "fecha": "2003-11-21",
-   "ref": "BOE-A-2003-21340",
-   "titulo": "Ley 44/2003, de 21 de noviembre, de ordenación de las profesiones sanitarias."
   },
   "Ley Orgánica 15/2003": {
    "tipo": "Ley Orgánica",
@@ -15305,6 +15305,13 @@
    "ref": "BOE-A-2007-13022",
    "titulo": "Ley Orgánica 8/2007, de 4 de julio, sobre financiación de los partidos políticos."
   },
+  "Ley 16/2007": {
+   "tipo": "Ley",
+   "num": 16,
+   "fecha": "2007-07-04",
+   "ref": "BOE-A-2007-13023",
+   "titulo": "Ley 16/2007, de 4 de julio, de reforma y adaptación de la legislación mercantil en materia contable para su armonización internacional con base en la normativa de la Unión Europea."
+  },
   "Ley 17/2007": {
    "tipo": "Ley",
    "num": 17,
@@ -15318,13 +15325,6 @@
    "fecha": "2007-07-04",
    "ref": "BOE-A-2007-13025",
    "titulo": "Ley 18/2007, de 4 de julio, por la que se procede a la integración de los trabajadores por cuenta propia del Régimen Especial Agrario de la Seguridad Social en el Régimen Especial de la Seguridad Soci"
-  },
-  "Ley 16/2007": {
-   "tipo": "Ley",
-   "num": 16,
-   "fecha": "2007-07-04",
-   "ref": "BOE-A-2007-13023",
-   "titulo": "Ley 16/2007, de 4 de julio, de reforma y adaptación de la legislación mercantil en materia contable para su armonización internacional con base en la normativa de la Unión Europea."
   },
   "Ley 19/2007": {
    "tipo": "Ley",
@@ -15543,19 +15543,19 @@
    "ref": "BOE-A-2007-19880",
    "titulo": "Ley 39/2007, de 19 de noviembre, de la carrera militar."
   },
-  "Ley Orgánica 15/2007": {
-   "tipo": "Ley Orgánica",
-   "num": 15,
-   "fecha": "2007-11-30",
-   "ref": "BOE-A-2007-20636",
-   "titulo": "Ley Orgánica 15/2007, de 30 de noviembre, por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal en materia de seguridad vial."
-  },
   "Ley Orgánica 14/2007": {
    "tipo": "Ley Orgánica",
    "num": 14,
    "fecha": "2007-11-30",
    "ref": "BOE-A-2007-20635",
    "titulo": "Ley Orgánica 14/2007, de 30 de noviembre, de reforma del Estatuto de Autonomía de Castilla y León."
+  },
+  "Ley Orgánica 15/2007": {
+   "tipo": "Ley Orgánica",
+   "num": 15,
+   "fecha": "2007-11-30",
+   "ref": "BOE-A-2007-20636",
+   "titulo": "Ley Orgánica 15/2007, de 30 de noviembre, por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal en materia de seguridad vial."
   },
   "Ley 40/2007": {
    "tipo": "Ley",
@@ -16222,19 +16222,19 @@
    "ref": "BOE-A-2010-5292",
    "titulo": "Ley 7/2010, de 31 de marzo, General de la Comunicación Audiovisual."
   },
-  "Real Decreto-ley 5/2010": {
-   "tipo": "Real Decreto-ley",
-   "num": 5,
-   "fecha": "2010-03-31",
-   "ref": "BOE-A-2010-5294",
-   "titulo": "Real Decreto-ley 5/2010, de 31 de marzo, por el que se amplía la vigencia de determinadas medidas económicas de carácter temporal."
-  },
   "Ley 8/2010": {
    "tipo": "Ley",
    "num": 8,
    "fecha": "2010-03-31",
    "ref": "BOE-A-2010-5293",
    "titulo": "Ley 8/2010, de 31 de marzo, por la que se establece el régimen sancionador previsto en los Reglamentos (CE) relativos al registro, a la evaluación, a la autorización y a la restricción de las sustanci"
+  },
+  "Real Decreto-ley 5/2010": {
+   "tipo": "Real Decreto-ley",
+   "num": 5,
+   "fecha": "2010-03-31",
+   "ref": "BOE-A-2010-5294",
+   "titulo": "Real Decreto-ley 5/2010, de 31 de marzo, por el que se amplía la vigencia de determinadas medidas económicas de carácter temporal."
   },
   "Real Decreto-ley 6/2010": {
    "tipo": "Real Decreto-ley",
@@ -16593,6 +16593,13 @@
    "ref": "BOE-A-2010-20140",
    "titulo": "Ley 44/2010, de 30 de diciembre, de aguas canarias."
   },
+  "Ley Orgánica 1/2011": {
+   "tipo": "Ley Orgánica",
+   "num": 1,
+   "fecha": "2011-01-28",
+   "ref": "BOE-A-2011-1638",
+   "titulo": "Ley Orgánica 1/2011, de 28 de enero, de reforma del Estatuto de Autonomía de la Comunidad Autónoma de Extremadura."
+  },
   "Ley Orgánica 2/2011": {
    "tipo": "Ley Orgánica",
    "num": 2,
@@ -16606,13 +16613,6 @@
    "fecha": "2011-01-28",
    "ref": "BOE-A-2011-1640",
    "titulo": "Ley Orgánica 3/2011, de 28 de enero, por la que se modifica la Ley Orgánica 5/1985, de 19 de junio, del Régimen Electoral General."
-  },
-  "Ley Orgánica 1/2011": {
-   "tipo": "Ley Orgánica",
-   "num": 1,
-   "fecha": "2011-01-28",
-   "ref": "BOE-A-2011-1638",
-   "titulo": "Ley Orgánica 1/2011, de 28 de enero, de reforma del Estatuto de Autonomía de la Comunidad Autónoma de Extremadura."
   },
   "Real Decreto-ley 1/2011": {
    "tipo": "Real Decreto-ley",
@@ -17531,19 +17531,19 @@
    "ref": "BOE-A-2013-5670",
    "titulo": "Ley 2/2013, de 29 de mayo, de protección y uso sostenible del litoral y de modificación de la Ley 22/1988, de 28 de julio, de Costas."
   },
-  "Ley 4/2013": {
-   "tipo": "Ley",
-   "num": 4,
-   "fecha": "2013-06-04",
-   "ref": "BOE-A-2013-5941",
-   "titulo": "Ley 4/2013, de 4 de junio, de medidas de flexibilización y fomento del mercado del alquiler de viviendas."
-  },
   "Ley 3/2013": {
    "tipo": "Ley",
    "num": 3,
    "fecha": "2013-06-04",
    "ref": "BOE-A-2013-5940",
    "titulo": "Ley 3/2013, de 4 de junio, de creación de la Comisión Nacional de los Mercados y la Competencia."
+  },
+  "Ley 4/2013": {
+   "tipo": "Ley",
+   "num": 4,
+   "fecha": "2013-06-04",
+   "ref": "BOE-A-2013-5941",
+   "titulo": "Ley 4/2013, de 4 de junio, de medidas de flexibilización y fomento del mercado del alquiler de viviendas."
   },
   "Ley 5/2013": {
    "tipo": "Ley",
@@ -18588,19 +18588,19 @@
    "ref": "BOE-A-2015-8564",
    "titulo": "Ley 29/2015, de 30 de julio, de cooperación jurídica internacional en materia civil."
   },
-  "Ley 31/2015": {
-   "tipo": "Ley",
-   "num": 31,
-   "fecha": "2015-09-09",
-   "ref": "BOE-A-2015-9735",
-   "titulo": "Ley 31/2015, de 9 de septiembre, por la que se modifica y actualiza la normativa en materia de autoempleo y se adoptan medidas de fomento y promoción del trabajo autónomo y de la Economía Social."
-  },
   "Ley 30/2015": {
    "tipo": "Ley",
    "num": 30,
    "fecha": "2015-09-09",
    "ref": "BOE-A-2015-9734",
    "titulo": "Ley 30/2015, de 9 de septiembre, por la que se regula el Sistema de Formación Profesional para el empleo en el ámbito laboral."
+  },
+  "Ley 31/2015": {
+   "tipo": "Ley",
+   "num": 31,
+   "fecha": "2015-09-09",
+   "ref": "BOE-A-2015-9735",
+   "titulo": "Ley 31/2015, de 9 de septiembre, por la que se modifica y actualiza la normativa en materia de autoempleo y se adoptan medidas de fomento y promoción del trabajo autónomo y de la Economía Social."
   },
   "Ley Orgánica 10/2015": {
    "tipo": "Ley Orgánica",
@@ -19253,19 +19253,19 @@
    "ref": "BOE-A-2018-14747",
    "titulo": "Real Decreto-ley 16/2018, de 26 de octubre, por el que se adoptan determinadas medidas de lucha contra el tráfico ilícito de personas y mercancías en relación con las embarcaciones utilizadas."
   },
-  "Ley 8/2018": {
-   "tipo": "Ley",
-   "num": 8,
-   "fecha": "2018-11-05",
-   "ref": "BOE-A-2018-15139",
-   "titulo": "Ley 8/2018, de 5 de noviembre, por la que se modifica la Ley 19/1994, de 6 de julio, de modificación del Régimen Económico y Fiscal de Canarias."
-  },
   "Ley Orgánica 1/2018": {
    "tipo": "Ley Orgánica",
    "num": 1,
    "fecha": "2018-11-05",
    "ref": "BOE-A-2018-15138",
    "titulo": "Ley Orgánica 1/2018, de 5 de noviembre, de reforma del Estatuto de Autonomía de Canarias."
+  },
+  "Ley 8/2018": {
+   "tipo": "Ley",
+   "num": 8,
+   "fecha": "2018-11-05",
+   "ref": "BOE-A-2018-15139",
+   "titulo": "Ley 8/2018, de 5 de noviembre, por la que se modifica la Ley 19/1994, de 6 de julio, de modificación del Régimen Económico y Fiscal de Canarias."
   },
   "Real Decreto-ley 17/2018": {
    "tipo": "Real Decreto-ley",
@@ -20954,19 +20954,19 @@
    "ref": "BOE-A-2023-5364",
    "titulo": "Ley Orgánica 1/2023, de 28 de febrero, por la que se modifica la Ley Orgánica 2/2010, de 3 de marzo, de salud sexual y reproductiva y de la interrupción voluntaria del embarazo."
   },
-  "Ley 4/2023": {
-   "tipo": "Ley",
-   "num": 4,
-   "fecha": "2023-02-28",
-   "ref": "BOE-A-2023-5366",
-   "titulo": "Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI."
-  },
   "Ley 3/2023": {
    "tipo": "Ley",
    "num": 3,
    "fecha": "2023-02-28",
    "ref": "BOE-A-2023-5365",
    "titulo": "Ley 3/2023, de 28 de febrero, de Empleo."
+  },
+  "Ley 4/2023": {
+   "tipo": "Ley",
+   "num": 4,
+   "fecha": "2023-02-28",
+   "ref": "BOE-A-2023-5366",
+   "titulo": "Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI."
   },
   "Real Decreto-ley 2/2023": {
    "tipo": "Real Decreto-ley",
