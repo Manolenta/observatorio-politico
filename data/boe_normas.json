@@ -1,5 +1,5 @@
 {
- "extraido": "2026-12-16T03:32:52+01:00",
+ "extraido": "2026-12-16T18:20:03+01:00",
  "fuente": "https://www.boe.es/buscar/boe.php",
  "nota": "Normas de la Jefatura del Estado en Sección I del BOE cuyo título empieza por 'Ley', 'Ley Orgánica' o 'Real Decreto-ley'; asignadas por fecha de la disposición. RDL derogados = 'Acuerdo de derogación' publicado por el Congreso (no convalidados).",
  "por_legislatura": [
@@ -236,12 +236,12 @@
    "años": 3.33,
    "leyes_ordinarias": 21,
    "leyes_organicas": 13,
-   "rdl": 76,
+   "rdl": 77,
    "rdl_derogados": 14,
    "rdl_convalidados_publicados": 58,
-   "rdl_por_año": 22.8,
+   "rdl_por_año": 23.1,
    "leyes_por_año": 10.2,
-   "ratio_rdl_leyes": 2.24
+   "ratio_rdl_leyes": 2.26
   }
  ],
  "por_año": {
@@ -494,7 +494,7 @@
    "RDL derogados": 2
   },
   "2026": {
-   "Real Decreto-ley": 45,
+   "Real Decreto-ley": 46,
    "Ley Orgánica": 4,
    "Ley": 4,
    "RDL derogados": 9
@@ -1295,7 +1295,7 @@
    "año": 2026,
    "tipo": "normas",
    "url": "https://www.boe.es/buscar/boe.php?campo%5B0%5D=ORIS&dato%5B0%5D%5B1%5D=1&operador%5B0%5D=and&campo%5B1%5D=TITULOS&dato%5B1%5D=ley&operador%5B1%5D=and&operador%5B6%5D=and&campo%5B6%5D=FPU&dato%5B6%5D%5B0%5D=2026-01-01&dato%5B6%5D%5B1%5D=2026-12-31&page_hits=2000&sort_field%5B0%5D=FPU&sort_order%5B0%5D=asc&accion=Buscar",
-   "resultados": 366
+   "resultados": 367
   },
   {
    "año": 2026,
@@ -11091,13 +11091,6 @@
    "ref": "BOE-A-1997-25335",
    "titulo": "Ley 49/1997, de 27 de noviembre, por la que se autoriza la participación del Reino de España en la séptima reposición de recursos del Fondo Africano de Desarrollo."
   },
-  "Ley 50/1997": {
-   "tipo": "Ley",
-   "num": 50,
-   "fecha": "1997-11-27",
-   "ref": "BOE-A-1997-25336",
-   "titulo": "Ley 50/1997, de 27 de noviembre, del Gobierno."
-  },
   "Ley 51/1997": {
    "tipo": "Ley",
    "num": 51,
@@ -11125,6 +11118,13 @@
    "fecha": "1997-11-27",
    "ref": "BOE-A-1997-25340",
    "titulo": "Ley 54/1997, de 27 de noviembre, del Sector Eléctrico."
+  },
+  "Ley 50/1997": {
+   "tipo": "Ley",
+   "num": 50,
+   "fecha": "1997-11-27",
+   "ref": "BOE-A-1997-25336",
+   "titulo": "Ley 50/1997, de 27 de noviembre, del Gobierno."
   },
   "Ley Orgánica 5/1997": {
    "tipo": "Ley Orgánica",
@@ -14017,13 +14017,6 @@
    "ref": "BOE-A-2003-21539",
    "titulo": "Ley 46/2003, de 25 de noviembre, reguladora del Museo Nacional del Prado."
   },
-  "Ley 47/2003": {
-   "tipo": "Ley",
-   "num": 47,
-   "fecha": "2003-11-26",
-   "ref": "BOE-A-2003-21614",
-   "titulo": "Ley 47/2003, de 26 de noviembre, General Presupuestaria."
-  },
   "Ley 48/2003": {
    "tipo": "Ley",
    "num": 48,
@@ -14037,6 +14030,13 @@
    "fecha": "2003-11-26",
    "ref": "BOE-A-2003-21616",
    "titulo": "Ley 49/2003, de 26 de noviembre, de Arrendamientos Rústicos."
+  },
+  "Ley 47/2003": {
+   "tipo": "Ley",
+   "num": 47,
+   "fecha": "2003-11-26",
+   "ref": "BOE-A-2003-21614",
+   "titulo": "Ley 47/2003, de 26 de noviembre, General Presupuestaria."
   },
   "Ley Orgánica 16/2003": {
    "tipo": "Ley Orgánica",
@@ -21849,6 +21849,13 @@
    "fecha": "2026-11-24",
    "ref": "BOE-A-2026-24703",
    "titulo": "Real Decreto-ley 45/2026, de 24 de noviembre, de medidas de promoción del uso del transporte público mediante la bonificación de abonos y títulos multiviaje en el año 2027 y de medidas financieras par"
+  },
+  "Real Decreto-ley 46/2026": {
+   "tipo": "Real Decreto-ley",
+   "num": 46,
+   "fecha": "2026-12-15",
+   "ref": "BOE-A-2026-26373",
+   "titulo": "Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social."
   },
   "Ley 49/1960": {
    "tipo": "Ley",
