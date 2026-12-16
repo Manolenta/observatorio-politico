@@ -1,5 +1,5 @@
 {
- "extraido": "2026-12-15T03:04:56+01:00",
+ "extraido": "2026-12-16T03:32:52+01:00",
  "fuente": "https://www.boe.es/buscar/boe.php",
  "nota": "Normas de la Jefatura del Estado en Sección I del BOE cuyo título empieza por 'Ley', 'Ley Orgánica' o 'Real Decreto-ley'; asignadas por fecha de la disposición. RDL derogados = 'Acuerdo de derogación' publicado por el Congreso (no convalidados).",
  "por_legislatura": [
@@ -231,7 +231,7 @@
   {
    "legislatura": "XV",
    "inicio": "2023-08-17",
-   "fin": "2026-12-15",
+   "fin": "2026-12-16",
    "gobierno": "Sánchez (PSOE-Sumar)",
    "años": 3.33,
    "leyes_ordinarias": 21,
@@ -4238,19 +4238,19 @@
    "ref": "BOE-A-1981-9346",
    "titulo": "Real Decreto-ley 7/1981, de 24 de abril, sobre aplazamiento excepcional de determinadas cuotas empresariales del Régimen Especial Agrario de la Seguridad Social."
   },
-  "Ley Orgánica 1/1981": {
-   "tipo": "Ley Orgánica",
-   "num": 1,
-   "fecha": "1981-04-06",
-   "ref": "BOE-A-1981-9564",
-   "titulo": "Ley Orgánica 1/1981, de 6 de abril, de Estatuto de Autonomía para Galicia."
-  },
   "Ley 7/1981": {
    "tipo": "Ley",
    "num": 7,
    "fecha": "1981-03-25",
    "ref": "BOE-A-1981-9565",
    "titulo": "Ley 7/1981, de 25 de marzo, reguladora del canon sobre la producción de la energía eléctrica."
+  },
+  "Ley Orgánica 1/1981": {
+   "tipo": "Ley Orgánica",
+   "num": 1,
+   "fecha": "1981-04-06",
+   "ref": "BOE-A-1981-9564",
+   "titulo": "Ley Orgánica 1/1981, de 6 de abril, de Estatuto de Autonomía para Galicia."
   },
   "Real Decreto-ley 8/1981": {
    "tipo": "Real Decreto-ley",
@@ -4952,13 +4952,6 @@
    "ref": "BOE-A-1982-16315",
    "titulo": "Ley 24/1982, de 16 de junio, sobre prácticas y enseñanzas sanitarias especializadas."
   },
-  "Ley Orgánica 5/1982": {
-   "tipo": "Ley Orgánica",
-   "num": 5,
-   "fecha": "1982-07-01",
-   "ref": "BOE-A-1982-17235",
-   "titulo": "Ley Orgánica 5/1982, de 1 de julio, de Estatuto de Autonomía de la Comunidad Valenciana."
-  },
   "Ley 25/1982": {
    "tipo": "Ley",
    "num": 25,
@@ -5021,6 +5014,13 @@
    "fecha": "1982-07-01",
    "ref": "BOE-A-1982-17244",
    "titulo": "Ley 33/1982, de 1 de julio, sobre concesión de un suplemento de crédito por importe de pesetas 18.000.000.000 al presupuesto en vigor del Ministerio de Industria y Energía, para dotar al Instituto Nac"
+  },
+  "Ley Orgánica 5/1982": {
+   "tipo": "Ley Orgánica",
+   "num": 5,
+   "fecha": "1982-07-01",
+   "ref": "BOE-A-1982-17235",
+   "titulo": "Ley Orgánica 5/1982, de 1 de julio, de Estatuto de Autonomía de la Comunidad Valenciana."
   },
   "Ley Orgánica 6/1982": {
    "tipo": "Ley Orgánica",
@@ -18077,19 +18077,19 @@
    "ref": "BOE-A-2014-10059",
    "titulo": "Real Decreto-ley 13/2014, de 3 de octubre, por el que se adoptan medidas urgentes en relación con el sistema gasista y la titularidad de centrales nucleares."
   },
-  "Ley 18/2014": {
-   "tipo": "Ley",
-   "num": 18,
-   "fecha": "2014-10-15",
-   "ref": "BOE-A-2014-10517",
-   "titulo": "Ley 18/2014, de 15 de octubre, de aprobación de medidas urgentes para el crecimiento, la competitividad y la eficiencia."
-  },
   "Ley 19/2014": {
    "tipo": "Ley",
    "num": 19,
    "fecha": "2014-10-15",
    "ref": "BOE-A-2014-10518",
    "titulo": "Ley 19/2014, de 15 de octubre, por la que se crea el Consejo General de Colegios Oficiales de Dietistas-Nutricionistas."
+  },
+  "Ley 18/2014": {
+   "tipo": "Ley",
+   "num": 18,
+   "fecha": "2014-10-15",
+   "ref": "BOE-A-2014-10517",
+   "titulo": "Ley 18/2014, de 15 de octubre, de aprobación de medidas urgentes para el crecimiento, la competitividad y la eficiencia."
   },
   "Ley Orgánica 6/2014": {
    "tipo": "Ley Orgánica",
