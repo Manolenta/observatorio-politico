@@ -3,6 +3,12 @@
 Generado automáticamente por `scripts/changelog.py` en cada actualización: solo se anotan las cifras que cambian.
 Los cambios de código y metodología están en el historial de git.
 
+## 2026-12-17 14:18 (hora de Madrid) · 4 cifras
+- CGPJ · 2026 · personas_fisicas: 47 → 100
+- CGPJ · 2026 · procedimientos: 11 → 22
+- Días en funciones · elecciones 2026-11-29: 17 → 18
+- macro · PIB per cápita en PPA (UE27=100) · 2025: 92 → 93
+
 ## 2026-12-16 18:21 (hora de Madrid) · 1 cifras
 - BOE · XV · rdl: 76 → 77
 

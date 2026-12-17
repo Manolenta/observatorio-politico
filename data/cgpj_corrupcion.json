@@ -1,5 +1,5 @@
 {
- "extraido": "2026-12-16T18:20:40+01:00",
+ "extraido": "2026-12-17T14:17:38+01:00",
  "fuente": "https://www.poderjudicial.es/cgpj/es/Temas/Transparencia/Repositorio-de-datos-sobre-procesos-por-corrupcion/",
  "nota": "Suma de los cuatro trimestres del 'Resumen nacional'. Solo corrupción pública (cargos y funcionarios con afectación de dinero público). Años incompletos marcados por nº de trimestres.",
  "trimestral": [
@@ -574,6 +574,19 @@
    "parc_condenatorias": 1,
    "absolutorias": 3,
    "otras_causas": 2
+  },
+  {
+   "año": 2026,
+   "trimestre": 3,
+   "url": "https://www.poderjudicial.es/cgpj/es/Temas/Transparencia/Repositorio-de-datos-sobre-procesos-por-corrupcion/ch.Consulta-de-datos.formato1/?anio=2026&tipo=RN&trimestre=3",
+   "personas_fisicas": 53,
+   "personas_juridicas": 3,
+   "procedimientos": 11,
+   "cond_conformidad": 3,
+   "cond_sin_conformidad": 1,
+   "parc_condenatorias": 1,
+   "absolutorias": 1,
+   "otras_causas": 1
   }
  ],
  "anual": {
@@ -699,15 +712,15 @@
    "otras_causas": 5
   },
   "2026": {
-   "trimestres": 2,
-   "personas_fisicas": 47,
-   "personas_juridicas": 4,
-   "procedimientos": 11,
-   "cond_conformidad": 13,
-   "cond_sin_conformidad": 13,
-   "parc_condenatorias": 3,
-   "absolutorias": 8,
-   "otras_causas": 5
+   "trimestres": 3,
+   "personas_fisicas": 100,
+   "personas_juridicas": 7,
+   "procedimientos": 22,
+   "cond_conformidad": 16,
+   "cond_sin_conformidad": 14,
+   "parc_condenatorias": 4,
+   "absolutorias": 9,
+   "otras_causas": 6
   }
  }
 }

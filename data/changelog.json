@@ -1,6 +1,33 @@
 {
  "entradas": [
   {
+   "fecha": "2026-12-17T14:18:06+01:00",
+   "n_cambios": 4,
+   "cambios": [
+    {
+     "cifra": "CGPJ · 2026 · personas_fisicas",
+     "antes": 47,
+     "ahora": 100
+    },
+    {
+     "cifra": "CGPJ · 2026 · procedimientos",
+     "antes": 11,
+     "ahora": 22
+    },
+    {
+     "cifra": "Días en funciones · elecciones 2026-11-29",
+     "antes": 17,
+     "ahora": 18
+    },
+    {
+     "cifra": "macro · PIB per cápita en PPA (UE27=100) · 2025",
+     "antes": 92,
+     "ahora": 93
+    }
+   ],
+   "nota": ""
+  },
+  {
    "fecha": "2026-12-16T18:21:04+01:00",
    "n_cambios": 1,
    "cambios": [
@@ -389,7 +416,7 @@
  ],
  "instantanea": {
   "macro · Crecimiento real del PIB (%) · 2025": 2.6,
-  "macro · PIB per cápita en PPA (UE27=100) · 2025": 92,
+  "macro · PIB per cápita en PPA (UE27=100) · 2025": 93,
   "macro · Tasa de paro 15-74 (%) · 2025": 10.5,
   "macro · Paro juvenil 15-24 (%) · 2025": 24.9,
   "macro · Deuda pública (% PIB, PDE) · 2025": 100.5,
@@ -548,8 +575,8 @@
   "CGPJ · 2024 · procedimientos": 35,
   "CGPJ · 2025 · personas_fisicas": 114,
   "CGPJ · 2025 · procedimientos": 25,
-  "CGPJ · 2026 · personas_fisicas": 47,
-  "CGPJ · 2026 · procedimientos": 11,
+  "CGPJ · 2026 · personas_fisicas": 100,
+  "CGPJ · 2026 · procedimientos": 22,
   "Presupuestos · 1978": "prórroga parcial: ley publicada después del 1 de enero",
   "Presupuestos · 1979": "prórroga parcial: ley publicada después del 1 de enero",
   "Presupuestos · 1980": "aprobados en plazo",
@@ -612,7 +639,7 @@
   "Días en funciones · elecciones 2015-12-20": 315,
   "Días en funciones · elecciones 2019-04-28": 254,
   "Días en funciones · elecciones 2023-07-23": 116,
-  "Días en funciones · elecciones 2026-11-29": 17,
+  "Días en funciones · elecciones 2026-11-29": 18,
   "Retraso CGPJ · renovación 1990-11-06": 21,
   "Retraso CGPJ · renovación 1996-07-23": 260,
   "Retraso CGPJ · renovación 2001-11-06": 106,
@@ -622,6 +649,6 @@
   "RDL tramitados como PL · XV": 43,
   "RDL tramitados como PL · XV · ley": 0
  },
- "ultima_ejecucion": "2026-12-16T18:21:04+01:00",
- "ultima_actualizacion_datos": "2026-12-16T18:21:04+01:00"
+ "ultima_ejecucion": "2026-12-17T14:18:06+01:00",
+ "ultima_actualizacion_datos": "2026-12-17T14:18:06+01:00"
 }
