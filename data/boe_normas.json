@@ -1,5 +1,5 @@
 {
- "extraido": "2026-12-17T14:16:49+01:00",
+ "extraido": "2026-12-18T13:55:06+01:00",
  "fuente": "https://www.boe.es/buscar/boe.php",
  "nota": "Normas de la Jefatura del Estado en Sección I del BOE cuyo título empieza por 'Ley', 'Ley Orgánica' o 'Real Decreto-ley'; asignadas por fecha de la disposición. RDL derogados = 'Acuerdo de derogación' publicado por el Congreso (no convalidados).",
  "por_legislatura": [
@@ -231,9 +231,9 @@
   {
    "legislatura": "XV",
    "inicio": "2023-08-17",
-   "fin": "2026-12-17",
+   "fin": "2026-12-18",
    "gobierno": "Sánchez (PSOE-Sumar)",
-   "años": 3.33,
+   "años": 3.34,
    "leyes_ordinarias": 21,
    "leyes_organicas": 13,
    "rdl": 77,
@@ -8681,7 +8681,7 @@
    "num": 8,
    "fecha": "1992-04-30",
    "ref": "BOE-A-1992-9361",
-   "titulo": "Ley 8/1992, de 30 de abril, de Modificación del Régimen de Permisos concedidos por las Leyes 8/1980, del Estatuto de los Trabajadores, y 30/1984, de Medidas para la Reforma de la Función Pública, a lo"
+   "titulo": "Ley 8/1992, de 30 de abril, de modificación del régimen de permisos concedidos por las Leyes 8/1980, del Estatuto de los Trabajadores, y 30/1984, de Medidas para la Reforma de la Función Pública, a lo"
   },
   "Ley 9/1992": {
    "tipo": "Ley",
@@ -18315,13 +18315,6 @@
    "ref": "BOE-A-2015-3441",
    "titulo": "Ley Orgánica 3/2015, de 30 de marzo, de control de la actividad económico-financiera de los Partidos Políticos, por la que se modifican la Ley Orgánica 8/2007, de 4 de julio, sobre financiación de los"
   },
-  "Ley Orgánica 4/2015": {
-   "tipo": "Ley Orgánica",
-   "num": 4,
-   "fecha": "2015-03-30",
-   "ref": "BOE-A-2015-3442",
-   "titulo": "Ley Orgánica 4/2015, de 30 de marzo, de protección de la seguridad ciudadana."
-  },
   "Ley 2/2015": {
    "tipo": "Ley",
    "num": 2,
@@ -18335,6 +18328,13 @@
    "fecha": "2015-03-30",
    "ref": "BOE-A-2015-3444",
    "titulo": "Ley 3/2015, de 30 de marzo, reguladora del ejercicio del alto cargo de la Administración General del Estado."
+  },
+  "Ley Orgánica 4/2015": {
+   "tipo": "Ley Orgánica",
+   "num": 4,
+   "fecha": "2015-03-30",
+   "ref": "BOE-A-2015-3442",
+   "titulo": "Ley Orgánica 4/2015, de 30 de marzo, de protección de la seguridad ciudadana."
   },
   "Ley Orgánica 5/2015": {
    "tipo": "Ley Orgánica",
@@ -20366,13 +20366,6 @@
    "ref": "BOE-A-2021-21307",
    "titulo": "Real Decreto-ley 30/2021, de 23 de diciembre, por el que se adoptan medidas urgentes de prevención y contención para hacer frente a la crisis sanitaria ocasionada por la COVID-19."
   },
-  "Ley Orgánica 11/2021": {
-   "tipo": "Ley Orgánica",
-   "num": 11,
-   "fecha": "2021-12-28",
-   "ref": "BOE-A-2021-21650",
-   "titulo": "Ley Orgánica 11/2021, de 28 de diciembre, de lucha contra el dopaje en el deporte."
-  },
   "Ley 20/2021": {
    "tipo": "Ley",
    "num": 20,
@@ -20400,6 +20393,13 @@
    "fecha": "2021-12-28",
    "ref": "BOE-A-2021-21654",
    "titulo": "Real Decreto-ley 31/2021, de 28 de diciembre, por el que se modifica la Ley 19/1994, de 6 de julio, de modificación del Régimen Económico y Fiscal de Canarias, y se fija un nuevo plazo para presentar "
+  },
+  "Ley Orgánica 11/2021": {
+   "tipo": "Ley Orgánica",
+   "num": 11,
+   "fecha": "2021-12-28",
+   "ref": "BOE-A-2021-21650",
+   "titulo": "Ley Orgánica 11/2021, de 28 de diciembre, de lucha contra el dopaje en el deporte."
   },
   "Real Decreto-ley 32/2021": {
    "tipo": "Real Decreto-ley",
