@@ -3,6 +3,10 @@
 Generado automáticamente por `scripts/changelog.py` en cada actualización: solo se anotan las cifras que cambian.
 Los cambios de código y metodología están en el historial de git.
 
+## 2026-12-21 16:33 (hora de Madrid) · 2 cifras
+- BOE · indultos · 1997: 717 → 716
+- Días en funciones · elecciones 2026-11-29: 19 → 22
+
 ## 2026-12-18 13:56 (hora de Madrid) · 1 cifras
 - Días en funciones · elecciones 2026-11-29: 18 → 19
 
