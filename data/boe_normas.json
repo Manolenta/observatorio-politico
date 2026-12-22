@@ -1,5 +1,5 @@
 {
- "extraido": "2026-12-21T16:32:43+01:00",
+ "extraido": "2026-12-22T15:09:54+01:00",
  "fuente": "https://www.boe.es/buscar/boe.php",
  "nota": "Normas de la Jefatura del Estado en Sección I del BOE cuyo título empieza por 'Ley', 'Ley Orgánica' o 'Real Decreto-ley'; asignadas por fecha de la disposición. RDL derogados = 'Acuerdo de derogación' publicado por el Congreso (no convalidados).",
  "por_legislatura": [
@@ -231,17 +231,17 @@
   {
    "legislatura": "XV",
    "inicio": "2023-08-17",
-   "fin": "2026-12-21",
+   "fin": "2026-12-22",
    "gobierno": "Sánchez (PSOE-Sumar)",
    "años": 3.35,
    "leyes_ordinarias": 21,
    "leyes_organicas": 13,
-   "rdl": 77,
+   "rdl": 80,
    "rdl_derogados": 14,
    "rdl_convalidados_publicados": 58,
-   "rdl_por_año": 23.0,
+   "rdl_por_año": 23.9,
    "leyes_por_año": 10.2,
-   "ratio_rdl_leyes": 2.26
+   "ratio_rdl_leyes": 2.35
   }
  ],
  "por_año": {
@@ -494,7 +494,7 @@
    "RDL derogados": 2
   },
   "2026": {
-   "Real Decreto-ley": 46,
+   "Real Decreto-ley": 49,
    "Ley Orgánica": 4,
    "Ley": 4,
    "RDL derogados": 9
@@ -699,7 +699,7 @@
   },
   {
    "año": 2026,
-   "indultos": 20
+   "indultos": 24
   }
  ],
  "consultas": [
@@ -1295,13 +1295,13 @@
    "año": 2026,
    "tipo": "normas",
    "url": "https://www.boe.es/buscar/boe.php?campo%5B0%5D=ORIS&dato%5B0%5D%5B1%5D=1&operador%5B0%5D=and&campo%5B1%5D=TITULOS&dato%5B1%5D=ley&operador%5B1%5D=and&operador%5B6%5D=and&campo%5B6%5D=FPU&dato%5B6%5D%5B0%5D=2026-01-01&dato%5B6%5D%5B1%5D=2026-12-31&page_hits=2000&sort_field%5B0%5D=FPU&sort_order%5B0%5D=asc&accion=Buscar",
-   "resultados": 369
+   "resultados": 372
   },
   {
    "año": 2026,
    "tipo": "indultos",
    "url": "https://www.boe.es/buscar/boe.php?campo%5B0%5D=ORIS&dato%5B0%5D%5B3%5D=3&operador%5B0%5D=and&campo%5B1%5D=TITULOS&dato%5B1%5D=%22se+indulta%22&operador%5B1%5D=and&operador%5B6%5D=and&campo%5B6%5D=FPU&dato%5B6%5D%5B0%5D=2026-01-01&dato%5B6%5D%5B1%5D=2026-12-31&page_hits=2000&sort_field%5B0%5D=FPU&sort_order%5B0%5D=asc&accion=Buscar",
-   "resultados": 20
+   "resultados": 24
   }
  ],
  "normas": {
@@ -14829,13 +14829,6 @@
    "ref": "BOE-A-2006-9957",
    "titulo": "Ley Orgánica 5/2006, de 5 de junio, complementaria de la Ley para la eficacia en la Unión Europea de las resoluciones de embargo y de aseguramiento de pruebas en procedimientos penales, por la que se "
   },
-  "Ley 17/2006": {
-   "tipo": "Ley",
-   "num": 17,
-   "fecha": "2006-06-05",
-   "ref": "BOE-A-2006-9958",
-   "titulo": "Ley 17/2006, de 5 de junio, de la radio y la televisión de titularidad estatal."
-  },
   "Ley 18/2006": {
    "tipo": "Ley",
    "num": 18,
@@ -14856,6 +14849,13 @@
    "fecha": "2006-06-05",
    "ref": "BOE-A-2006-9961",
    "titulo": "Ley 20/2006, de 5 de junio, de modificación de la Ley 5/1996, de 10 de enero, de creación de determinadas entidades de derecho público."
+  },
+  "Ley 17/2006": {
+   "tipo": "Ley",
+   "num": 17,
+   "fecha": "2006-06-05",
+   "ref": "BOE-A-2006-9958",
+   "titulo": "Ley 17/2006, de 5 de junio, de la radio y la televisión de titularidad estatal."
   },
   "Real Decreto-ley 5/2006": {
    "tipo": "Real Decreto-ley",
@@ -21521,19 +21521,19 @@
    "ref": "BOE-A-2026-5060",
    "titulo": "Real Decreto-ley 6/2026, de 3 de marzo, por el que se modifica la Ley 20/2022, de 19 de octubre, de Memoria Democrática, sobre reconocimiento a favor de personas fallecidas o con lesiones incapacitant"
   },
-  "Real Decreto-ley 7/2026": {
-   "tipo": "Real Decreto-ley",
-   "num": 7,
-   "fecha": "2026-03-20",
-   "ref": "BOE-A-2026-6544",
-   "titulo": "Real Decreto-ley 7/2026, de 20 de marzo, por el que se aprueba el Plan Integral de Respuesta a la Crisis en Oriente Medio."
-  },
   "Real Decreto-ley 8/2026": {
    "tipo": "Real Decreto-ley",
    "num": 8,
    "fecha": "2026-03-20",
    "ref": "BOE-A-2026-6545",
    "titulo": "Real Decreto-ley 8/2026, de 20 de marzo, de medidas en el alquiler en respuesta a las consecuencias económicas y sociales de la Guerra de Irán."
+  },
+  "Real Decreto-ley 7/2026": {
+   "tipo": "Real Decreto-ley",
+   "num": 7,
+   "fecha": "2026-03-20",
+   "ref": "BOE-A-2026-6544",
+   "titulo": "Real Decreto-ley 7/2026, de 20 de marzo, por el que se aprueba el Plan Integral de Respuesta a la Crisis en Oriente Medio."
   },
   "Ley Orgánica 1/2026": {
    "tipo": "Ley Orgánica",
@@ -21612,19 +21612,19 @@
    "ref": "BOE-A-2026-13643",
    "titulo": "Real Decreto-ley 17/2026, de 23 de junio, de medidas extraordinarias para el fortalecimiento y consolidación del Sistema para la Autonomía y Atención a la Dependencia."
   },
-  "Real Decreto-ley 18/2026": {
-   "tipo": "Real Decreto-ley",
-   "num": 18,
-   "fecha": "2026-06-29",
-   "ref": "BOE-A-2026-14112",
-   "titulo": "Real Decreto-ley 18/2026, de 29 de junio, por el que se adoptan determinadas medidas en el marco del Plan Integral de Respuesta a la Crisis en Oriente Medio."
-  },
   "Real Decreto-ley 19/2026": {
    "tipo": "Real Decreto-ley",
    "num": 19,
    "fecha": "2026-06-29",
    "ref": "BOE-A-2026-14113",
    "titulo": "Real Decreto-ley 19/2026, de 29 de junio, de medidas urgentes en materia de jubilación parcial anticipada del personal laboral de las Administraciones Públicas y de complemento de insularidad en Illes"
+  },
+  "Real Decreto-ley 18/2026": {
+   "tipo": "Real Decreto-ley",
+   "num": 18,
+   "fecha": "2026-06-29",
+   "ref": "BOE-A-2026-14112",
+   "titulo": "Real Decreto-ley 18/2026, de 29 de junio, por el que se adoptan determinadas medidas en el marco del Plan Integral de Respuesta a la Crisis en Oriente Medio."
   },
   "Ley Orgánica 2/2026": {
    "tipo": "Ley Orgánica",
@@ -21856,6 +21856,27 @@
    "fecha": "2026-12-15",
    "ref": "BOE-A-2026-26373",
    "titulo": "Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social."
+  },
+  "Real Decreto-ley 47/2026": {
+   "tipo": "Real Decreto-ley",
+   "num": 47,
+   "fecha": "2026-12-21",
+   "ref": "BOE-A-2026-26785",
+   "titulo": "Real Decreto-ley 47/2026, de 21 de diciembre, de medidas urgentes en materia económica y empresarial."
+  },
+  "Real Decreto-ley 48/2026": {
+   "tipo": "Real Decreto-ley",
+   "num": 48,
+   "fecha": "2026-12-21",
+   "ref": "BOE-A-2026-26786",
+   "titulo": "Real Decreto-ley 48/2026, de 21 de diciembre, para garantizar la prestación del servicio público encomendado a la Corporación Radio Televisión Española, S.A., S.M.E."
+  },
+  "Real Decreto-ley 49/2026": {
+   "tipo": "Real Decreto-ley",
+   "num": 49,
+   "fecha": "2026-12-21",
+   "ref": "BOE-A-2026-26787",
+   "titulo": "Real Decreto-ley 49/2026, de 21 de diciembre, por el que se adoptan y se prorrogan determinadas medidas en el marco del Plan Integral de Respuesta a la Crisis en Oriente Medio."
   },
   "Ley 49/1960": {
    "tipo": "Ley",
