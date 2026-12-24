@@ -3,6 +3,12 @@
 Generado automáticamente por `scripts/changelog.py` en cada actualización: solo se anotan las cifras que cambian.
 Los cambios de código y metodología están en el historial de git.
 
+## 2026-12-24 15:02 (hora de Madrid) · 4 cifras
+- BOE · IV · rdl_convalidados_publicados: 27 → 28
+- BOE · XV · rdl_convalidados_publicados: 58 → 63
+- Días en funciones · elecciones 2026-11-29: 23 → 25
+- macro · Productividad por hora trabajada (UE27=100, PPS) · 2025: 95.3 → 97.2
+
 ## 2026-12-22 15:10 (hora de Madrid) · 3 cifras
 - BOE · XV · rdl: 77 → 80
 - BOE · indultos · 2026: 20 → 24

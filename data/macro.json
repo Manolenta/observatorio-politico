@@ -1,10 +1,10 @@
 {
- "extraido": "2026-12-22T15:06:25+01:00",
+ "extraido": "2026-12-24T14:56:35+01:00",
  "indicadores": [
   {
    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tec00115?unit=CLV_PCH_PRE&na_item=B1GQ&geo=ES&geo=EU27_2020&geo=EA20&geo=DE&geo=FR&geo=IT&geo=PT",
    "web": "https://ec.europa.eu/eurostat/databrowser/view/tec00115/default/table",
-   "actualizado_fuente": "2026-12-22T11:00:00+0100",
+   "actualizado_fuente": "2026-12-23T11:00:00+0100",
    "series": {
     "EU27_2020": {
      "2014": 1.6,
@@ -1411,7 +1411,7 @@
   {
    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tesem160?na_item=NLPR_HW&geo=ES&geo=EU27_2020&geo=EA20&geo=DE&geo=FR&geo=IT&geo=PT",
    "web": "https://ec.europa.eu/eurostat/databrowser/view/tesem160/default/table",
-   "actualizado_fuente": "2026-12-18T11:00:00+0100",
+   "actualizado_fuente": "2026-12-23T11:00:00+0100",
    "series": {
     "EU27_2020": {
      "2005": 100.0,
@@ -1501,9 +1501,9 @@
      "2020": 90.7,
      "2021": 92.4,
      "2022": 94.2,
-     "2023": 96.2,
-     "2024": 95.7,
-     "2025": 95.3
+     "2023": 96.7,
+     "2024": 96.8,
+     "2025": 97.2
     },
     "FR": {
      "2005": 131.7,

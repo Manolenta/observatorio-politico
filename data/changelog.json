@@ -1,6 +1,33 @@
 {
  "entradas": [
   {
+   "fecha": "2026-12-24T15:02:36+01:00",
+   "n_cambios": 4,
+   "cambios": [
+    {
+     "cifra": "BOE · IV · rdl_convalidados_publicados",
+     "antes": 27,
+     "ahora": 28
+    },
+    {
+     "cifra": "BOE · XV · rdl_convalidados_publicados",
+     "antes": 58,
+     "ahora": 63
+    },
+    {
+     "cifra": "Días en funciones · elecciones 2026-11-29",
+     "antes": 23,
+     "ahora": 25
+    },
+    {
+     "cifra": "macro · Productividad por hora trabajada (UE27=100, PPS) · 2025",
+     "antes": 95.3,
+     "ahora": 97.2
+    }
+   ],
+   "nota": ""
+  },
+  {
    "fecha": "2026-12-22T15:10:57+01:00",
    "n_cambios": 3,
    "cambios": [
@@ -473,7 +500,7 @@
   "macro · Deuda pública (% PIB, PDE) · 2025": 100.5,
   "macro · Déficit (-)/superávit público (% PIB) · 2025": -2.4,
   "macro · Inflación IPCA (media anual, %) · 2025": 2.7,
-  "macro · Productividad por hora trabajada (UE27=100, PPS) · 2025": 95.3,
+  "macro · Productividad por hora trabajada (UE27=100, PPS) · 2025": 97.2,
   "BOE · Constituyente · leyes_ordinarias": 104,
   "BOE · Constituyente · leyes_organicas": 0,
   "BOE · Constituyente · rdl": 58,
@@ -497,7 +524,7 @@
   "BOE · IV · leyes_ordinarias": 111,
   "BOE · IV · leyes_organicas": 23,
   "BOE · IV · rdl": 30,
-  "BOE · IV · rdl_convalidados_publicados": 27,
+  "BOE · IV · rdl_convalidados_publicados": 28,
   "BOE · IV · rdl_derogados": 0,
   "BOE · V · leyes_ordinarias": 109,
   "BOE · V · leyes_organicas": 38,
@@ -552,7 +579,7 @@
   "BOE · XV · leyes_ordinarias": 21,
   "BOE · XV · leyes_organicas": 13,
   "BOE · XV · rdl": 80,
-  "BOE · XV · rdl_convalidados_publicados": 58,
+  "BOE · XV · rdl_convalidados_publicados": 63,
   "BOE · XV · rdl_derogados": 14,
   "BOE · indultos · 1977": 199,
   "BOE · indultos · 1978": 200,
@@ -690,7 +717,7 @@
   "Días en funciones · elecciones 2015-12-20": 315,
   "Días en funciones · elecciones 2019-04-28": 254,
   "Días en funciones · elecciones 2023-07-23": 116,
-  "Días en funciones · elecciones 2026-11-29": 23,
+  "Días en funciones · elecciones 2026-11-29": 25,
   "Retraso CGPJ · renovación 1990-11-06": 21,
   "Retraso CGPJ · renovación 1996-07-23": 260,
   "Retraso CGPJ · renovación 2001-11-06": 106,
@@ -700,6 +727,6 @@
   "RDL tramitados como PL · XV": 43,
   "RDL tramitados como PL · XV · ley": 0
  },
- "ultima_ejecucion": "2026-12-22T15:10:57+01:00",
- "ultima_actualizacion_datos": "2026-12-22T15:10:57+01:00"
+ "ultima_ejecucion": "2026-12-24T15:02:36+01:00",
+ "ultima_actualizacion_datos": "2026-12-24T15:02:36+01:00"
 }

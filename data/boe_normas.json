@@ -1,5 +1,5 @@
 {
- "extraido": "2026-12-22T15:09:54+01:00",
+ "extraido": "2026-12-24T15:01:19+01:00",
  "fuente": "https://www.boe.es/buscar/boe.php",
  "nota": "Normas de la Jefatura del Estado en Sección I del BOE cuyo título empieza por 'Ley', 'Ley Orgánica' o 'Real Decreto-ley'; asignadas por fecha de la disposición. RDL derogados = 'Acuerdo de derogación' publicado por el Congreso (no convalidados).",
  "por_legislatura": [
@@ -73,7 +73,7 @@
    "leyes_organicas": 23,
    "rdl": 30,
    "rdl_derogados": 0,
-   "rdl_convalidados_publicados": 27,
+   "rdl_convalidados_publicados": 28,
    "rdl_por_año": 8.3,
    "leyes_por_año": 37.2,
    "ratio_rdl_leyes": 0.22
@@ -231,16 +231,16 @@
   {
    "legislatura": "XV",
    "inicio": "2023-08-17",
-   "fin": "2026-12-22",
+   "fin": "2026-12-24",
    "gobierno": "Sánchez (PSOE-Sumar)",
    "años": 3.35,
    "leyes_ordinarias": 21,
    "leyes_organicas": 13,
    "rdl": 80,
    "rdl_derogados": 14,
-   "rdl_convalidados_publicados": 58,
+   "rdl_convalidados_publicados": 63,
    "rdl_por_año": 23.9,
-   "leyes_por_año": 10.2,
+   "leyes_por_año": 10.1,
    "ratio_rdl_leyes": 2.35
   }
  ],
@@ -1295,7 +1295,7 @@
    "año": 2026,
    "tipo": "normas",
    "url": "https://www.boe.es/buscar/boe.php?campo%5B0%5D=ORIS&dato%5B0%5D%5B1%5D=1&operador%5B0%5D=and&campo%5B1%5D=TITULOS&dato%5B1%5D=ley&operador%5B1%5D=and&operador%5B6%5D=and&campo%5B6%5D=FPU&dato%5B6%5D%5B0%5D=2026-01-01&dato%5B6%5D%5B1%5D=2026-12-31&page_hits=2000&sort_field%5B0%5D=FPU&sort_order%5B0%5D=asc&accion=Buscar",
-   "resultados": 372
+   "resultados": 382
   },
   {
    "año": 2026,
@@ -3755,13 +3755,6 @@
    "ref": "BOE-A-1980-20454",
    "titulo": "Real Decreto-ley 7/1980, de 29 de agosto, de medidas urgentes para la iniciación del curso escolar 1980-81, ampliación de plantillas de Cuerpos docentes y concesión de suplementos de crédito para ayud"
   },
-  "Ley Orgánica 8/1980": {
-   "tipo": "Ley Orgánica",
-   "num": 8,
-   "fecha": "1980-09-22",
-   "ref": "BOE-A-1980-21166",
-   "titulo": "Ley Orgánica 8/1980, de 22 de septiembre, de Financiación de las Comunidades Autónomas."
-  },
   "Real Decreto-ley 8/1980": {
    "tipo": "Real Decreto-ley",
    "num": 8,
@@ -3775,6 +3768,13 @@
    "fecha": "1980-09-26",
    "ref": "BOE-A-1980-21168",
    "titulo": "Real Decreto-ley 9/1980, de 26 de septiembre, sobre financiación de los Ayuntamientos y tasa del juego."
+  },
+  "Ley Orgánica 8/1980": {
+   "tipo": "Ley Orgánica",
+   "num": 8,
+   "fecha": "1980-09-22",
+   "ref": "BOE-A-1980-21166",
+   "titulo": "Ley Orgánica 8/1980, de 22 de septiembre, de Financiación de las Comunidades Autónomas."
   },
   "Real Decreto-ley 10/1980": {
    "tipo": "Real Decreto-ley",
@@ -4903,13 +4903,6 @@
    "ref": "BOE-A-1982-15030",
    "titulo": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja."
   },
-  "Ley Orgánica 4/1982": {
-   "tipo": "Ley Orgánica",
-   "num": 4,
-   "fecha": "1982-06-09",
-   "ref": "BOE-A-1982-15031",
-   "titulo": "Ley Orgánica 4/1982, de 9 de junio, de Estatuto de Autonomía para la Región de Murcia."
-  },
   "Ley 20/1982": {
    "tipo": "Ley",
    "num": 20,
@@ -4923,6 +4916,13 @@
    "fecha": "1982-06-09",
    "ref": "BOE-A-1982-15033",
    "titulo": "Ley 21/1982, de 9 de junio, sobre medidas para la reconversión industrial."
+  },
+  "Ley Orgánica 4/1982": {
+   "tipo": "Ley Orgánica",
+   "num": 4,
+   "fecha": "1982-06-09",
+   "ref": "BOE-A-1982-15031",
+   "titulo": "Ley Orgánica 4/1982, de 9 de junio, de Estatuto de Autonomía para la Región de Murcia."
   },
   "Ley 22/1982": {
    "tipo": "Ley",
@@ -4951,13 +4951,6 @@
    "fecha": "1982-06-16",
    "ref": "BOE-A-1982-16315",
    "titulo": "Ley 24/1982, de 16 de junio, sobre prácticas y enseñanzas sanitarias especializadas."
-  },
-  "Ley Orgánica 5/1982": {
-   "tipo": "Ley Orgánica",
-   "num": 5,
-   "fecha": "1982-07-01",
-   "ref": "BOE-A-1982-17235",
-   "titulo": "Ley Orgánica 5/1982, de 1 de julio, de Estatuto de Autonomía de la Comunidad Valenciana."
   },
   "Ley 25/1982": {
    "tipo": "Ley",
@@ -5021,6 +5014,13 @@
    "fecha": "1982-07-01",
    "ref": "BOE-A-1982-17244",
    "titulo": "Ley 33/1982, de 1 de julio, sobre concesión de un suplemento de crédito por importe de pesetas 18.000.000.000 al presupuesto en vigor del Ministerio de Industria y Energía, para dotar al Instituto Nac"
+  },
+  "Ley Orgánica 5/1982": {
+   "tipo": "Ley Orgánica",
+   "num": 5,
+   "fecha": "1982-07-01",
+   "ref": "BOE-A-1982-17235",
+   "titulo": "Ley Orgánica 5/1982, de 1 de julio, de Estatuto de Autonomía de la Comunidad Valenciana."
   },
   "Ley Orgánica 6/1982": {
    "tipo": "Ley Orgánica",
@@ -13933,19 +13933,19 @@
    "ref": "BOE-A-2003-20976",
    "titulo": "Ley 37/2003, de 17 de noviembre, del Ruido."
   },
-  "Ley 38/2003": {
-   "tipo": "Ley",
-   "num": 38,
-   "fecha": "2003-11-17",
-   "ref": "BOE-A-2003-20977",
-   "titulo": "Ley 38/2003, de 17 de noviembre, General de Subvenciones."
-  },
   "Ley 39/2003": {
    "tipo": "Ley",
    "num": 39,
    "fecha": "2003-11-17",
    "ref": "BOE-A-2003-20978",
    "titulo": "Ley 39/2003, de 17 de noviembre, del Sector Ferroviario."
+  },
+  "Ley 38/2003": {
+   "tipo": "Ley",
+   "num": 38,
+   "fecha": "2003-11-17",
+   "ref": "BOE-A-2003-20977",
+   "titulo": "Ley 38/2003, de 17 de noviembre, General de Subvenciones."
   },
   "Ley 40/2003": {
    "tipo": "Ley",
@@ -18182,19 +18182,19 @@
    "ref": "BOE-A-2014-12408",
    "titulo": "Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil."
   },
-  "Ley 30/2014": {
-   "tipo": "Ley",
-   "num": 30,
-   "fecha": "2014-12-03",
-   "ref": "BOE-A-2014-12588",
-   "titulo": "Ley 30/2014, de 3 de diciembre, de Parques Nacionales."
-  },
   "Ley 31/2014": {
    "tipo": "Ley",
    "num": 31,
    "fecha": "2014-12-03",
    "ref": "BOE-A-2014-12589",
    "titulo": "Ley 31/2014, de 3 de diciembre, por la que se modifica la Ley de Sociedades de Capital para la mejora del gobierno corporativo."
+  },
+  "Ley 30/2014": {
+   "tipo": "Ley",
+   "num": 30,
+   "fecha": "2014-12-03",
+   "ref": "BOE-A-2014-12588",
+   "titulo": "Ley 30/2014, de 3 de diciembre, de Parques Nacionales."
   },
   "Ley Orgánica 8/2014": {
    "tipo": "Ley Orgánica",
@@ -22878,6 +22878,10 @@
    "fecha": "1991-11-29",
    "ref_acuerdo": "BOE-A-1991-30580"
   },
+  "Real Decreto-ley 5/1991": {
+   "fecha": "1991-12-20",
+   "ref_acuerdo": "BOE-A-1992-1788"
+  },
   "Real Decreto-ley 1/1992": {
    "fecha": "1992-04-03",
    "ref_acuerdo": "BOE-A-1992-9879"
@@ -25165,6 +25169,26 @@
   "Real Decreto-ley 41/2026": {
    "fecha": "2026-11-20",
    "ref_acuerdo": "BOE-A-2026-25024"
+  },
+  "Real Decreto-ley 45/2026": {
+   "fecha": "2026-11-24",
+   "ref_acuerdo": "BOE-A-2026-27037"
+  },
+  "Real Decreto-ley 46/2026": {
+   "fecha": "2026-12-15",
+   "ref_acuerdo": "BOE-A-2026-27038"
+  },
+  "Real Decreto-ley 42/2026": {
+   "fecha": "2026-11-24",
+   "ref_acuerdo": "BOE-A-2026-27039"
+  },
+  "Real Decreto-ley 43/2026": {
+   "fecha": "2026-11-24",
+   "ref_acuerdo": "BOE-A-2026-27040"
+  },
+  "Real Decreto-ley 44/2026": {
+   "fecha": "2026-11-24",
+   "ref_acuerdo": "BOE-A-2026-27041"
   }
  },
  "nota_xv": "La XV Legislatura se cuenta hasta hoy: Cortes disueltas el 2026-10-06 (RD 806/2026); siguen publicándose normas aprobadas antes de la disolución y RDL que convalida la Diputación Permanente."
