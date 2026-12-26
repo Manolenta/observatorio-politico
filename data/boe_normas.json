@@ -1,5 +1,5 @@
 {
- "extraido": "2026-12-25T14:56:11+01:00",
+ "extraido": "2026-12-26T14:13:24+01:00",
  "fuente": "https://www.boe.es/buscar/boe.php",
  "nota": "Normas de la Jefatura del Estado en Sección I del BOE cuyo título empieza por 'Ley', 'Ley Orgánica' o 'Real Decreto-ley'; asignadas por fecha de la disposición. RDL derogados = 'Acuerdo de derogación' publicado por el Congreso (no convalidados).",
  "por_legislatura": [
@@ -231,7 +231,7 @@
   {
    "legislatura": "XV",
    "inicio": "2023-08-17",
-   "fin": "2026-12-25",
+   "fin": "2026-12-26",
    "gobierno": "Sánchez (PSOE-Sumar)",
    "años": 3.36,
    "leyes_ordinarias": 21,
@@ -3755,6 +3755,13 @@
    "ref": "BOE-A-1980-20454",
    "titulo": "Real Decreto-ley 7/1980, de 29 de agosto, de medidas urgentes para la iniciación del curso escolar 1980-81, ampliación de plantillas de Cuerpos docentes y concesión de suplementos de crédito para ayud"
   },
+  "Ley Orgánica 8/1980": {
+   "tipo": "Ley Orgánica",
+   "num": 8,
+   "fecha": "1980-09-22",
+   "ref": "BOE-A-1980-21166",
+   "titulo": "Ley Orgánica 8/1980, de 22 de septiembre, de Financiación de las Comunidades Autónomas."
+  },
   "Real Decreto-ley 8/1980": {
    "tipo": "Real Decreto-ley",
    "num": 8,
@@ -3768,13 +3775,6 @@
    "fecha": "1980-09-26",
    "ref": "BOE-A-1980-21168",
    "titulo": "Real Decreto-ley 9/1980, de 26 de septiembre, sobre financiación de los Ayuntamientos y tasa del juego."
-  },
-  "Ley Orgánica 8/1980": {
-   "tipo": "Ley Orgánica",
-   "num": 8,
-   "fecha": "1980-09-22",
-   "ref": "BOE-A-1980-21166",
-   "titulo": "Ley Orgánica 8/1980, de 22 de septiembre, de Financiación de las Comunidades Autónomas."
   },
   "Real Decreto-ley 10/1980": {
    "tipo": "Real Decreto-ley",
@@ -4903,6 +4903,13 @@
    "ref": "BOE-A-1982-15030",
    "titulo": "Ley Orgánica 3/1982, de 9 de junio, de Estatuto de Autonomía de La Rioja."
   },
+  "Ley Orgánica 4/1982": {
+   "tipo": "Ley Orgánica",
+   "num": 4,
+   "fecha": "1982-06-09",
+   "ref": "BOE-A-1982-15031",
+   "titulo": "Ley Orgánica 4/1982, de 9 de junio, de Estatuto de Autonomía para la Región de Murcia."
+  },
   "Ley 20/1982": {
    "tipo": "Ley",
    "num": 20,
@@ -4916,13 +4923,6 @@
    "fecha": "1982-06-09",
    "ref": "BOE-A-1982-15033",
    "titulo": "Ley 21/1982, de 9 de junio, sobre medidas para la reconversión industrial."
-  },
-  "Ley Orgánica 4/1982": {
-   "tipo": "Ley Orgánica",
-   "num": 4,
-   "fecha": "1982-06-09",
-   "ref": "BOE-A-1982-15031",
-   "titulo": "Ley Orgánica 4/1982, de 9 de junio, de Estatuto de Autonomía para la Región de Murcia."
   },
   "Ley 22/1982": {
    "tipo": "Ley",
@@ -4951,6 +4951,13 @@
    "fecha": "1982-06-16",
    "ref": "BOE-A-1982-16315",
    "titulo": "Ley 24/1982, de 16 de junio, sobre prácticas y enseñanzas sanitarias especializadas."
+  },
+  "Ley Orgánica 5/1982": {
+   "tipo": "Ley Orgánica",
+   "num": 5,
+   "fecha": "1982-07-01",
+   "ref": "BOE-A-1982-17235",
+   "titulo": "Ley Orgánica 5/1982, de 1 de julio, de Estatuto de Autonomía de la Comunidad Valenciana."
   },
   "Ley 25/1982": {
    "tipo": "Ley",
@@ -5014,13 +5021,6 @@
    "fecha": "1982-07-01",
    "ref": "BOE-A-1982-17244",
    "titulo": "Ley 33/1982, de 1 de julio, sobre concesión de un suplemento de crédito por importe de pesetas 18.000.000.000 al presupuesto en vigor del Ministerio de Industria y Energía, para dotar al Instituto Nac"
-  },
-  "Ley Orgánica 5/1982": {
-   "tipo": "Ley Orgánica",
-   "num": 5,
-   "fecha": "1982-07-01",
-   "ref": "BOE-A-1982-17235",
-   "titulo": "Ley Orgánica 5/1982, de 1 de julio, de Estatuto de Autonomía de la Comunidad Valenciana."
   },
   "Ley Orgánica 6/1982": {
    "tipo": "Ley Orgánica",
@@ -9670,6 +9670,13 @@
    "ref": "BOE-A-1994-24612",
    "titulo": "Ley Orgánica 16/1994, de 8 de noviembre, por la que se reforma la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial."
   },
+  "Ley 29/1994": {
+   "tipo": "Ley",
+   "num": 29,
+   "fecha": "1994-11-24",
+   "ref": "BOE-A-1994-26003",
+   "titulo": "Ley 29/1994, de 24 de noviembre, de Arrendamientos Urbanos."
+  },
   "Ley 30/1994": {
    "tipo": "Ley",
    "num": 30,
@@ -9683,13 +9690,6 @@
    "fecha": "1994-11-24",
    "ref": "BOE-A-1994-26005",
    "titulo": "Ley 31/1994, de 24 de noviembre, de modificación del artículo 9.1 de la Ley 29/1990, de 26 de diciembre, del Fondo de Compensación Interterritorial."
-  },
-  "Ley 29/1994": {
-   "tipo": "Ley",
-   "num": 29,
-   "fecha": "1994-11-24",
-   "ref": "BOE-A-1994-26003",
-   "titulo": "Ley 29/1994, de 24 de noviembre, de Arrendamientos Urbanos."
   },
   "Real Decreto-ley 12/1994": {
    "tipo": "Real Decreto-ley",
@@ -13933,19 +13933,19 @@
    "ref": "BOE-A-2003-20976",
    "titulo": "Ley 37/2003, de 17 de noviembre, del Ruido."
   },
-  "Ley 39/2003": {
-   "tipo": "Ley",
-   "num": 39,
-   "fecha": "2003-11-17",
-   "ref": "BOE-A-2003-20978",
-   "titulo": "Ley 39/2003, de 17 de noviembre, del Sector Ferroviario."
-  },
   "Ley 38/2003": {
    "tipo": "Ley",
    "num": 38,
    "fecha": "2003-11-17",
    "ref": "BOE-A-2003-20977",
    "titulo": "Ley 38/2003, de 17 de noviembre, General de Subvenciones."
+  },
+  "Ley 39/2003": {
+   "tipo": "Ley",
+   "num": 39,
+   "fecha": "2003-11-17",
+   "ref": "BOE-A-2003-20978",
+   "titulo": "Ley 39/2003, de 17 de noviembre, del Sector Ferroviario."
   },
   "Ley 40/2003": {
    "tipo": "Ley",
@@ -14829,6 +14829,13 @@
    "ref": "BOE-A-2006-9957",
    "titulo": "Ley Orgánica 5/2006, de 5 de junio, complementaria de la Ley para la eficacia en la Unión Europea de las resoluciones de embargo y de aseguramiento de pruebas en procedimientos penales, por la que se "
   },
+  "Ley 17/2006": {
+   "tipo": "Ley",
+   "num": 17,
+   "fecha": "2006-06-05",
+   "ref": "BOE-A-2006-9958",
+   "titulo": "Ley 17/2006, de 5 de junio, de la radio y la televisión de titularidad estatal."
+  },
   "Ley 18/2006": {
    "tipo": "Ley",
    "num": 18,
@@ -14849,13 +14856,6 @@
    "fecha": "2006-06-05",
    "ref": "BOE-A-2006-9961",
    "titulo": "Ley 20/2006, de 5 de junio, de modificación de la Ley 5/1996, de 10 de enero, de creación de determinadas entidades de derecho público."
-  },
-  "Ley 17/2006": {
-   "tipo": "Ley",
-   "num": 17,
-   "fecha": "2006-06-05",
-   "ref": "BOE-A-2006-9958",
-   "titulo": "Ley 17/2006, de 5 de junio, de la radio y la televisión de titularidad estatal."
   },
   "Real Decreto-ley 5/2006": {
    "tipo": "Real Decreto-ley",
@@ -15074,6 +15074,20 @@
    "ref": "BOE-A-2006-22865",
    "titulo": "Ley 42/2006, de 28 de diciembre, de Presupuestos Generales del Estado para el año 2007."
   },
+  "Ley 43/2006": {
+   "tipo": "Ley",
+   "num": 43,
+   "fecha": "2006-12-29",
+   "ref": "BOE-A-2006-22949",
+   "titulo": "Ley 43/2006, de 29 de diciembre, para la mejora del crecimiento y del empleo."
+  },
+  "Ley 44/2006": {
+   "tipo": "Ley",
+   "num": 44,
+   "fecha": "2006-12-29",
+   "ref": "BOE-A-2006-22950",
+   "titulo": "Ley 44/2006, de 29 de diciembre, de mejora de la protección de los consumidores y usuarios."
+  },
   "Real Decreto-ley 11/2006": {
    "tipo": "Real Decreto-ley",
    "num": 11,
@@ -15094,20 +15108,6 @@
    "fecha": "2006-12-29",
    "ref": "BOE-A-2006-22953",
    "titulo": "Real Decreto-ley 13/2006, de 29 de diciembre, por el que se establecen medidas urgentes en relación con el programa PREVER para la modernización del parque de vehículos automóviles, el incremento de l"
-  },
-  "Ley 43/2006": {
-   "tipo": "Ley",
-   "num": 43,
-   "fecha": "2006-12-29",
-   "ref": "BOE-A-2006-22949",
-   "titulo": "Ley 43/2006, de 29 de diciembre, para la mejora del crecimiento y del empleo."
-  },
-  "Ley 44/2006": {
-   "tipo": "Ley",
-   "num": 44,
-   "fecha": "2006-12-29",
-   "ref": "BOE-A-2006-22950",
-   "titulo": "Ley 44/2006, de 29 de diciembre, de mejora de la protección de los consumidores y usuarios."
   },
   "Real Decreto-ley 1/2007": {
    "tipo": "Real Decreto-ley",
@@ -18182,19 +18182,19 @@
    "ref": "BOE-A-2014-12408",
    "titulo": "Ley 29/2014, de 28 de noviembre, de Régimen del Personal de la Guardia Civil."
   },
-  "Ley 31/2014": {
-   "tipo": "Ley",
-   "num": 31,
-   "fecha": "2014-12-03",
-   "ref": "BOE-A-2014-12589",
-   "titulo": "Ley 31/2014, de 3 de diciembre, por la que se modifica la Ley de Sociedades de Capital para la mejora del gobierno corporativo."
-  },
   "Ley 30/2014": {
    "tipo": "Ley",
    "num": 30,
    "fecha": "2014-12-03",
    "ref": "BOE-A-2014-12588",
    "titulo": "Ley 30/2014, de 3 de diciembre, de Parques Nacionales."
+  },
+  "Ley 31/2014": {
+   "tipo": "Ley",
+   "num": 31,
+   "fecha": "2014-12-03",
+   "ref": "BOE-A-2014-12589",
+   "titulo": "Ley 31/2014, de 3 de diciembre, por la que se modifica la Ley de Sociedades de Capital para la mejora del gobierno corporativo."
   },
   "Ley Orgánica 8/2014": {
    "tipo": "Ley Orgánica",
@@ -18679,19 +18679,19 @@
    "ref": "BOE-A-2015-10440",
    "titulo": "Ley 38/2015, de 29 de septiembre, del sector ferroviario."
   },
-  "Ley 40/2015": {
-   "tipo": "Ley",
-   "num": 40,
-   "fecha": "2015-10-01",
-   "ref": "BOE-A-2015-10566",
-   "titulo": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público."
-  },
   "Ley 39/2015": {
    "tipo": "Ley",
    "num": 39,
    "fecha": "2015-10-01",
    "ref": "BOE-A-2015-10565",
    "titulo": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas."
+  },
+  "Ley 40/2015": {
+   "tipo": "Ley",
+   "num": 40,
+   "fecha": "2015-10-01",
+   "ref": "BOE-A-2015-10566",
+   "titulo": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público."
   },
   "Real Decreto-ley 11/2015": {
    "tipo": "Real Decreto-ley",
@@ -21521,19 +21521,19 @@
    "ref": "BOE-A-2026-5060",
    "titulo": "Real Decreto-ley 6/2026, de 3 de marzo, por el que se modifica la Ley 20/2022, de 19 de octubre, de Memoria Democrática, sobre reconocimiento a favor de personas fallecidas o con lesiones incapacitant"
   },
-  "Real Decreto-ley 8/2026": {
-   "tipo": "Real Decreto-ley",
-   "num": 8,
-   "fecha": "2026-03-20",
-   "ref": "BOE-A-2026-6545",
-   "titulo": "Real Decreto-ley 8/2026, de 20 de marzo, de medidas en el alquiler en respuesta a las consecuencias económicas y sociales de la Guerra de Irán."
-  },
   "Real Decreto-ley 7/2026": {
    "tipo": "Real Decreto-ley",
    "num": 7,
    "fecha": "2026-03-20",
    "ref": "BOE-A-2026-6544",
    "titulo": "Real Decreto-ley 7/2026, de 20 de marzo, por el que se aprueba el Plan Integral de Respuesta a la Crisis en Oriente Medio."
+  },
+  "Real Decreto-ley 8/2026": {
+   "tipo": "Real Decreto-ley",
+   "num": 8,
+   "fecha": "2026-03-20",
+   "ref": "BOE-A-2026-6545",
+   "titulo": "Real Decreto-ley 8/2026, de 20 de marzo, de medidas en el alquiler en respuesta a las consecuencias económicas y sociales de la Guerra de Irán."
   },
   "Ley Orgánica 1/2026": {
    "tipo": "Ley Orgánica",
@@ -21612,19 +21612,19 @@
    "ref": "BOE-A-2026-13643",
    "titulo": "Real Decreto-ley 17/2026, de 23 de junio, de medidas extraordinarias para el fortalecimiento y consolidación del Sistema para la Autonomía y Atención a la Dependencia."
   },
-  "Real Decreto-ley 19/2026": {
-   "tipo": "Real Decreto-ley",
-   "num": 19,
-   "fecha": "2026-06-29",
-   "ref": "BOE-A-2026-14113",
-   "titulo": "Real Decreto-ley 19/2026, de 29 de junio, de medidas urgentes en materia de jubilación parcial anticipada del personal laboral de las Administraciones Públicas y de complemento de insularidad en Illes"
-  },
   "Real Decreto-ley 18/2026": {
    "tipo": "Real Decreto-ley",
    "num": 18,
    "fecha": "2026-06-29",
    "ref": "BOE-A-2026-14112",
    "titulo": "Real Decreto-ley 18/2026, de 29 de junio, por el que se adoptan determinadas medidas en el marco del Plan Integral de Respuesta a la Crisis en Oriente Medio."
+  },
+  "Real Decreto-ley 19/2026": {
+   "tipo": "Real Decreto-ley",
+   "num": 19,
+   "fecha": "2026-06-29",
+   "ref": "BOE-A-2026-14113",
+   "titulo": "Real Decreto-ley 19/2026, de 29 de junio, de medidas urgentes en materia de jubilación parcial anticipada del personal laboral de las Administraciones Públicas y de complemento de insularidad en Illes"
   },
   "Ley Orgánica 2/2026": {
    "tipo": "Ley Orgánica",
