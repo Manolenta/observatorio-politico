@@ -1,5 +1,5 @@
 {
- "extraido": "2026-12-27T14:27:34+01:00",
+ "extraido": "2026-12-28T17:48:15+01:00",
  "fuente": "https://www.boe.es/buscar/boe.php",
  "nota": "Normas de la Jefatura del Estado en Sección I del BOE cuyo título empieza por 'Ley', 'Ley Orgánica' o 'Real Decreto-ley'; asignadas por fecha de la disposición. RDL derogados = 'Acuerdo de derogación' publicado por el Congreso (no convalidados).",
  "por_legislatura": [
@@ -231,7 +231,7 @@
   {
    "legislatura": "XV",
    "inicio": "2023-08-17",
-   "fin": "2026-12-27",
+   "fin": "2026-12-28",
    "gobierno": "Sánchez (PSOE-Sumar)",
    "años": 3.36,
    "leyes_ordinarias": 21,
@@ -4637,13 +4637,6 @@
    "ref": "BOE-A-1982-633",
    "titulo": "Ley Orgánica 6/1981, de 30 de diciembre, de Estatuto de Autonomía para Andalucía."
   },
-  "Ley Orgánica 7/1981": {
-   "tipo": "Ley Orgánica",
-   "num": 7,
-   "fecha": "1981-12-30",
-   "ref": "BOE-A-1982-634",
-   "titulo": "Ley Orgánica 7/1981, de 30 de diciembre, de Estatuto de Autonomía para Asturias."
-  },
   "Ley Orgánica 8/1981": {
    "tipo": "Ley Orgánica",
    "num": 8,
@@ -4671,6 +4664,13 @@
    "fecha": "1981-12-24",
    "ref": "BOE-A-1982-638",
    "titulo": "Ley 49/1981, de 24 de diciembre, del Estatuto de la explotación familiar agraria y de los agricultores jóvenes."
+  },
+  "Ley Orgánica 7/1981": {
+   "tipo": "Ley Orgánica",
+   "num": 7,
+   "fecha": "1981-12-30",
+   "ref": "BOE-A-1982-634",
+   "titulo": "Ley Orgánica 7/1981, de 30 de diciembre, de Estatuto de Autonomía para Asturias."
   },
   "Ley 50/1981": {
    "tipo": "Ley",
@@ -17020,13 +17020,6 @@
    "ref": "BOE-A-2011-15625",
    "titulo": "Ley 35/2011, de 4 de octubre, sobre titularidad compartida de las explotaciones agrarias."
   },
-  "Ley 36/2011": {
-   "tipo": "Ley",
-   "num": 36,
-   "fecha": "2011-10-10",
-   "ref": "BOE-A-2011-15936",
-   "titulo": "Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social."
-  },
   "Ley 37/2011": {
    "tipo": "Ley",
    "num": 37,
@@ -17040,6 +17033,13 @@
    "fecha": "2011-10-10",
    "ref": "BOE-A-2011-15938",
    "titulo": "Ley 38/2011, de 10 de octubre, de reforma de la Ley 22/2003, de 9 de julio, Concursal."
+  },
+  "Ley 36/2011": {
+   "tipo": "Ley",
+   "num": 36,
+   "fecha": "2011-10-10",
+   "ref": "BOE-A-2011-15936",
+   "titulo": "Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social."
   },
   "Real Decreto-ley 15/2011": {
    "tipo": "Real Decreto-ley",
@@ -17531,19 +17531,19 @@
    "ref": "BOE-A-2013-5670",
    "titulo": "Ley 2/2013, de 29 de mayo, de protección y uso sostenible del litoral y de modificación de la Ley 22/1988, de 28 de julio, de Costas."
   },
-  "Ley 3/2013": {
-   "tipo": "Ley",
-   "num": 3,
-   "fecha": "2013-06-04",
-   "ref": "BOE-A-2013-5940",
-   "titulo": "Ley 3/2013, de 4 de junio, de creación de la Comisión Nacional de los Mercados y la Competencia."
-  },
   "Ley 4/2013": {
    "tipo": "Ley",
    "num": 4,
    "fecha": "2013-06-04",
    "ref": "BOE-A-2013-5941",
    "titulo": "Ley 4/2013, de 4 de junio, de medidas de flexibilización y fomento del mercado del alquiler de viviendas."
+  },
+  "Ley 3/2013": {
+   "tipo": "Ley",
+   "num": 3,
+   "fecha": "2013-06-04",
+   "ref": "BOE-A-2013-5940",
+   "titulo": "Ley 3/2013, de 4 de junio, de creación de la Comisión Nacional de los Mercados y la Competencia."
   },
   "Ley 5/2013": {
    "tipo": "Ley",
@@ -21822,13 +21822,6 @@
    "ref": "BOE-A-2026-24438",
    "titulo": "Real Decreto-ley 41/2026, de 20 de noviembre, por el que se modifica la Ley 1/2005, de 9 de marzo, por la que se regula el régimen del comercio de derechos de emisión de gases de efecto invernadero."
   },
-  "Real Decreto-ley 42/2026": {
-   "tipo": "Real Decreto-ley",
-   "num": 42,
-   "fecha": "2026-11-24",
-   "ref": "BOE-A-2026-24700",
-   "titulo": "Real Decreto-ley 42/2026, de 24 de noviembre, por el que se modifican el texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre, "
-  },
   "Real Decreto-ley 43/2026": {
    "tipo": "Real Decreto-ley",
    "num": 43,
@@ -21836,19 +21829,26 @@
    "ref": "BOE-A-2026-24701",
    "titulo": "Real Decreto-ley 43/2026, de 24 de noviembre, por el que se prorroga para 2027 la aplicación del Impuesto sobre el margen de intereses y comisiones de determinadas entidades financieras, se adoptan me"
   },
-  "Real Decreto-ley 44/2026": {
-   "tipo": "Real Decreto-ley",
-   "num": 44,
-   "fecha": "2026-11-24",
-   "ref": "BOE-A-2026-24702",
-   "titulo": "Real Decreto-ley 44/2026, de 24 de noviembre, de contratos de créditos al consumo y de protección de los prestatarios en la cesión de carteras de créditos dudosos."
-  },
   "Real Decreto-ley 45/2026": {
    "tipo": "Real Decreto-ley",
    "num": 45,
    "fecha": "2026-11-24",
    "ref": "BOE-A-2026-24703",
    "titulo": "Real Decreto-ley 45/2026, de 24 de noviembre, de medidas de promoción del uso del transporte público mediante la bonificación de abonos y títulos multiviaje en el año 2027 y de medidas financieras par"
+  },
+  "Real Decreto-ley 42/2026": {
+   "tipo": "Real Decreto-ley",
+   "num": 42,
+   "fecha": "2026-11-24",
+   "ref": "BOE-A-2026-24700",
+   "titulo": "Real Decreto-ley 42/2026, de 24 de noviembre, por el que se modifican el texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre, "
+  },
+  "Real Decreto-ley 44/2026": {
+   "tipo": "Real Decreto-ley",
+   "num": 44,
+   "fecha": "2026-11-24",
+   "ref": "BOE-A-2026-24702",
+   "titulo": "Real Decreto-ley 44/2026, de 24 de noviembre, de contratos de créditos al consumo y de protección de los prestatarios en la cesión de carteras de créditos dudosos."
   },
   "Real Decreto-ley 46/2026": {
    "tipo": "Real Decreto-ley",

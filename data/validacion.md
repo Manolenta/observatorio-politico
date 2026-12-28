@@ -1,12 +1,11 @@
 # Validación
 
-Errores: 0 · Avisos: 9 · Enlaces comprobados: 42
+Errores: 0 · Avisos: 8 · Enlaces comprobados: 42
 
 ## Errores
 
 ## Avisos
 - institucional: rdl_proyecto_xv: Fallo al actualizar; dato anterior: 403 Client Error: Forbidden for url: https://www.congreso.es/es/opendata/iniciativas
-- Enlace no responde (429): https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/rule-law_es
 - Enlace no responde (403): https://www.coe.int/es/web/greco/evaluations/spain
 - Enlace no responde (403): https://www.congreso.es/es/opendata/iniciativas
 - Enlace no responde (403): https://www.imf.org/external/datamapper/GGXCNL_NGDP@WEO/ESP
