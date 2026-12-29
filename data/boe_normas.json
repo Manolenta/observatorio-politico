@@ -1,5 +1,5 @@
 {
- "extraido": "2026-12-28T17:48:15+01:00",
+ "extraido": "2026-12-29T16:07:51+01:00",
  "fuente": "https://www.boe.es/buscar/boe.php",
  "nota": "Normas de la Jefatura del Estado en Sección I del BOE cuyo título empieza por 'Ley', 'Ley Orgánica' o 'Real Decreto-ley'; asignadas por fecha de la disposición. RDL derogados = 'Acuerdo de derogación' publicado por el Congreso (no convalidados).",
  "por_legislatura": [
@@ -231,9 +231,9 @@
   {
    "legislatura": "XV",
    "inicio": "2023-08-17",
-   "fin": "2026-12-28",
+   "fin": "2026-12-29",
    "gobierno": "Sánchez (PSOE-Sumar)",
-   "años": 3.36,
+   "años": 3.37,
    "leyes_ordinarias": 21,
    "leyes_organicas": 13,
    "rdl": 80,
@@ -1295,7 +1295,7 @@
    "año": 2026,
    "tipo": "normas",
    "url": "https://www.boe.es/buscar/boe.php?campo%5B0%5D=ORIS&dato%5B0%5D%5B1%5D=1&operador%5B0%5D=and&campo%5B1%5D=TITULOS&dato%5B1%5D=ley&operador%5B1%5D=and&operador%5B6%5D=and&campo%5B6%5D=FPU&dato%5B6%5D%5B0%5D=2026-01-01&dato%5B6%5D%5B1%5D=2026-12-31&page_hits=2000&sort_field%5B0%5D=FPU&sort_order%5B0%5D=asc&accion=Buscar",
-   "resultados": 382
+   "resultados": 386
   },
   {
    "año": 2026,
@@ -5183,20 +5183,6 @@
    "ref": "BOE-A-1982-20819",
    "titulo": "Ley Orgánica 8/1982, de 10 de agosto, de Estatuto de Autonomía de Aragón."
   },
-  "Ley Orgánica 9/1982": {
-   "tipo": "Ley Orgánica",
-   "num": 9,
-   "fecha": "1982-08-10",
-   "ref": "BOE-A-1982-20820",
-   "titulo": "Ley Orgánica 9/1982, de 10 de agosto, de Estatuto de Autonomía de Castilla-La Mancha."
-  },
-  "Ley Orgánica 10/1982": {
-   "tipo": "Ley Orgánica",
-   "num": 10,
-   "fecha": "1982-08-10",
-   "ref": "BOE-A-1982-20821",
-   "titulo": "Ley Orgánica 10/1982, de 10 de agosto, de Estatuto de Autonomía de Canarias."
-  },
   "Ley Orgánica 11/1982": {
    "tipo": "Ley Orgánica",
    "num": 11,
@@ -5217,6 +5203,20 @@
    "fecha": "1982-08-10",
    "ref": "BOE-A-1982-20824",
    "titulo": "Ley Orgánica 13/1982, de 10 de agosto, de reintegración y amejoramiento del Régimen Foral de Navarra."
+  },
+  "Ley Orgánica 10/1982": {
+   "tipo": "Ley Orgánica",
+   "num": 10,
+   "fecha": "1982-08-10",
+   "ref": "BOE-A-1982-20821",
+   "titulo": "Ley Orgánica 10/1982, de 10 de agosto, de Estatuto de Autonomía de Canarias."
+  },
+  "Ley Orgánica 9/1982": {
+   "tipo": "Ley Orgánica",
+   "num": 9,
+   "fecha": "1982-08-10",
+   "ref": "BOE-A-1982-20820",
+   "titulo": "Ley Orgánica 9/1982, de 10 de agosto, de Estatuto de Autonomía de Castilla-La Mancha."
   },
   "Real Decreto-ley 12/1982": {
    "tipo": "Real Decreto-ley",
@@ -5358,19 +5358,19 @@
    "ref": "BOE-A-1983-6317",
    "titulo": "Ley Orgánica 3/1983, de 25 de febrero, de Estatuto de Autonomía de la Comunidad de Madrid."
   },
-  "Ley Orgánica 4/1983": {
-   "tipo": "Ley Orgánica",
-   "num": 4,
-   "fecha": "1983-02-25",
-   "ref": "BOE-A-1983-6483",
-   "titulo": "Ley Orgánica 4/1983, de 25 de febrero, de Estatuto de Autonomía de Castilla-León."
-  },
   "Ley Orgánica 5/1983": {
    "tipo": "Ley Orgánica",
    "num": 5,
    "fecha": "1983-03-01",
    "ref": "BOE-A-1983-6484",
    "titulo": "Ley Orgánica 5/1983, de 1 de marzo, por la que se aplica el artículo 144, c), de la Constitución a la provincia de Segovia."
+  },
+  "Ley Orgánica 4/1983": {
+   "tipo": "Ley Orgánica",
+   "num": 4,
+   "fecha": "1983-02-25",
+   "ref": "BOE-A-1983-6483",
+   "titulo": "Ley Orgánica 4/1983, de 25 de febrero, de Estatuto de Autonomía de Castilla-León."
   },
   "Ley Orgánica 6/1983": {
    "tipo": "Ley Orgánica",
@@ -15543,19 +15543,19 @@
    "ref": "BOE-A-2007-19880",
    "titulo": "Ley 39/2007, de 19 de noviembre, de la carrera militar."
   },
-  "Ley Orgánica 14/2007": {
-   "tipo": "Ley Orgánica",
-   "num": 14,
-   "fecha": "2007-11-30",
-   "ref": "BOE-A-2007-20635",
-   "titulo": "Ley Orgánica 14/2007, de 30 de noviembre, de reforma del Estatuto de Autonomía de Castilla y León."
-  },
   "Ley Orgánica 15/2007": {
    "tipo": "Ley Orgánica",
    "num": 15,
    "fecha": "2007-11-30",
    "ref": "BOE-A-2007-20636",
    "titulo": "Ley Orgánica 15/2007, de 30 de noviembre, por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal en materia de seguridad vial."
+  },
+  "Ley Orgánica 14/2007": {
+   "tipo": "Ley Orgánica",
+   "num": 14,
+   "fecha": "2007-11-30",
+   "ref": "BOE-A-2007-20635",
+   "titulo": "Ley Orgánica 14/2007, de 30 de noviembre, de reforma del Estatuto de Autonomía de Castilla y León."
   },
   "Ley 40/2007": {
    "tipo": "Ley",
@@ -21822,6 +21822,20 @@
    "ref": "BOE-A-2026-24438",
    "titulo": "Real Decreto-ley 41/2026, de 20 de noviembre, por el que se modifica la Ley 1/2005, de 9 de marzo, por la que se regula el régimen del comercio de derechos de emisión de gases de efecto invernadero."
   },
+  "Real Decreto-ley 44/2026": {
+   "tipo": "Real Decreto-ley",
+   "num": 44,
+   "fecha": "2026-11-24",
+   "ref": "BOE-A-2026-24702",
+   "titulo": "Real Decreto-ley 44/2026, de 24 de noviembre, de contratos de créditos al consumo y de protección de los prestatarios en la cesión de carteras de créditos dudosos."
+  },
+  "Real Decreto-ley 42/2026": {
+   "tipo": "Real Decreto-ley",
+   "num": 42,
+   "fecha": "2026-11-24",
+   "ref": "BOE-A-2026-24700",
+   "titulo": "Real Decreto-ley 42/2026, de 24 de noviembre, por el que se modifican el texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre, "
+  },
   "Real Decreto-ley 43/2026": {
    "tipo": "Real Decreto-ley",
    "num": 43,
@@ -21835,20 +21849,6 @@
    "fecha": "2026-11-24",
    "ref": "BOE-A-2026-24703",
    "titulo": "Real Decreto-ley 45/2026, de 24 de noviembre, de medidas de promoción del uso del transporte público mediante la bonificación de abonos y títulos multiviaje en el año 2027 y de medidas financieras par"
-  },
-  "Real Decreto-ley 42/2026": {
-   "tipo": "Real Decreto-ley",
-   "num": 42,
-   "fecha": "2026-11-24",
-   "ref": "BOE-A-2026-24700",
-   "titulo": "Real Decreto-ley 42/2026, de 24 de noviembre, por el que se modifican el texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre, "
-  },
-  "Real Decreto-ley 44/2026": {
-   "tipo": "Real Decreto-ley",
-   "num": 44,
-   "fecha": "2026-11-24",
-   "ref": "BOE-A-2026-24702",
-   "titulo": "Real Decreto-ley 44/2026, de 24 de noviembre, de contratos de créditos al consumo y de protección de los prestatarios en la cesión de carteras de créditos dudosos."
   },
   "Real Decreto-ley 46/2026": {
    "tipo": "Real Decreto-ley",
@@ -25174,10 +25174,6 @@
    "fecha": "2026-11-24",
    "ref_acuerdo": "BOE-A-2026-27037"
   },
-  "Real Decreto-ley 46/2026": {
-   "fecha": "2026-12-15",
-   "ref_acuerdo": "BOE-A-2026-27038"
-  },
   "Real Decreto-ley 42/2026": {
    "fecha": "2026-11-24",
    "ref_acuerdo": "BOE-A-2026-27039"
@@ -25189,6 +25185,10 @@
   "Real Decreto-ley 44/2026": {
    "fecha": "2026-11-24",
    "ref_acuerdo": "BOE-A-2026-27041"
+  },
+  "Real Decreto-ley 46/2026": {
+   "fecha": "2026-12-15",
+   "ref_acuerdo": "BOE-A-2026-27038"
   }
  },
  "nota_xv": "La XV Legislatura se cuenta hasta hoy: Cortes disueltas el 2026-10-06 (RD 806/2026); siguen publicándose normas aprobadas antes de la disolución y RDL que convalida la Diputación Permanente."
